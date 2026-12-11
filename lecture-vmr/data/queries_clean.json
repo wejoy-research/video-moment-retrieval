@@ -1,0 +1,6632 @@
+[
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0001",
+  "query": "What are the modules covered in the database systems course?",
+  "type": "conceptual",
+  "start": 15.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0002",
+  "query": "What is the definition of a database?",
+  "type": "definitional",
+  "start": 150.0,
+  "end": 180.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0004",
+  "query": "What is the primary purpose of a database?",
+  "type": "definitional",
+  "start": 210.0,
+  "end": 255.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0006",
+  "query": "How does a database management system differ from a regular database?",
+  "type": "definitional",
+  "start": 360.0,
+  "end": 435.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0007",
+  "query": "What standardized language is used to pose queries in a database management system?",
+  "type": "procedural",
+  "start": 525.0,
+  "end": 570.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0008",
+  "query": "Why is secondary storage important in database systems?",
+  "type": "conceptual",
+  "start": 420.0,
+  "end": 495.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0009",
+  "query": "Why is data retrieval in databases time-consuming?",
+  "type": "conceptual",
+  "start": 585.0,
+  "end": 630.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0010",
+  "query": "What is an example of a consistency requirement in a railway reservation system?",
+  "type": "definitional",
+  "start": 720.0,
+  "end": 765.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0011",
+  "query": "Why is guaranteed data availability important in DBMS?",
+  "type": "conceptual",
+  "start": 795.0,
+  "end": 870.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0012",
+  "query": "What measures ensure data availability during disk failures?",
+  "type": "procedural",
+  "start": 900.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0013",
+  "query": "How does a DBMS ensure data availability during system failures?",
+  "type": "conceptual",
+  "start": 900.0,
+  "end": 975.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0014",
+  "query": "What method is used to protect data from catastrophic failures like fires?",
+  "type": "procedural",
+  "start": 915.0,
+  "end": 975.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0015",
+  "query": "How does a DBMS handle application crashes that affect database changes?",
+  "type": "conceptual",
+  "start": 960.0,
+  "end": 1035.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0016",
+  "query": "Why is a DBMS necessary instead of using file systems for data management?",
+  "type": "conceptual",
+  "start": 1125.0,
+  "end": 1200.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0017",
+  "query": "What is the main problem with data redundancy in storage?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1275.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0018",
+  "query": "Why does data redundancy lead to inconsistency?",
+  "type": "conceptual",
+  "start": 1230.0,
+  "end": 1290.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0019",
+  "query": "What challenges arise when handling multiple queries with custom programs?",
+  "type": "procedural",
+  "start": 1395.0,
+  "end": 1470.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0022",
+  "query": "What is the separation of data and metadata in a DBMS?",
+  "type": "definitional",
+  "start": 1545.0,
+  "end": 1605.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0023",
+  "query": "What is program data independence in a DBMS?",
+  "type": "definitional",
+  "start": 1590.0,
+  "end": 1665.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0024",
+  "query": "How does SQL contribute to the general-purpose nature of a DBMS?",
+  "type": "conceptual",
+  "start": 1755.0,
+  "end": 1815.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0025",
+  "query": "Why is SQL important for database management?",
+  "type": "conceptual",
+  "start": 1770.0,
+  "end": 1845.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0026",
+  "query": "How do you develop a database for academic purposes?",
+  "type": "procedural",
+  "start": 1875.0,
+  "end": 1935.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0027",
+  "query": "What are examples of popular database management systems?",
+  "type": "definitional",
+  "start": 1995.0,
+  "end": 2040.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0028",
+  "query": "What is a data model in database systems?",
+  "type": "definitional",
+  "start": 2040.0,
+  "end": 2085.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0030",
+  "query": "What is an entity relationship model?",
+  "type": "definitional",
+  "start": 2355.0,
+  "end": 2400.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0031",
+  "query": "What is a representational data model?",
+  "type": "definitional",
+  "start": 2250.0,
+  "end": 2310.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0032",
+  "query": "How is the physical data model used in database design?",
+  "type": "procedural",
+  "start": 2280.0,
+  "end": 2340.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0033",
+  "query": "What are the main concepts discussed in the database design process?",
+  "type": "conceptual",
+  "start": 2400.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0034",
+  "query": "What are the main entities in a university database?",
+  "type": "definitional",
+  "start": 2415.0,
+  "end": 2460.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0035",
+  "query": "How are relationships like enrollment modeled in a database?",
+  "type": "procedural",
+  "start": 2430.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "001_sEaYXwmsLw0",
+  "yt": "sEaYXwmsLw0",
+  "query_id": "Q0036",
+  "query": "What attributes are included in a student entity?",
+  "type": "definitional",
+  "start": 2475.0,
+  "end": 2520.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0001",
+  "query": "What is a data model?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 45.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0002",
+  "query": "Why are multiple levels of abstraction needed in data models?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 90.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0003",
+  "query": "What is the purpose of different abstraction levels in data models?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0004",
+  "query": "Who are the stakeholders in an information system?",
+  "type": "definitional",
+  "start": 75.0,
+  "end": 120.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0005",
+  "query": "What is the conceptual data model in database management?",
+  "type": "conceptual",
+  "start": 255.0,
+  "end": 285.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0006",
+  "query": "What are the components of the Entity-Relationship model?",
+  "type": "definitional",
+  "start": 330.0,
+  "end": 405.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0007",
+  "query": "How are attributes defined in the ER model?",
+  "type": "procedural",
+  "start": 375.0,
+  "end": 405.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0008",
+  "query": "What are examples of relationships in the ER model?",
+  "type": "conceptual",
+  "start": 390.0,
+  "end": 435.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0009",
+  "query": "What is the definition of a relation in a relational database?",
+  "type": "definitional",
+  "start": 585.0,
+  "end": 645.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0010",
+  "query": "What is a data model in the context of database systems?",
+  "type": "definitional",
+  "start": 660.0,
+  "end": 690.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0012",
+  "query": "How does a DBMS manage multiple databases?",
+  "type": "conceptual",
+  "start": 720.0,
+  "end": 795.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0013",
+  "query": "What is the difference between schema and data in DBMS?",
+  "type": "definitional",
+  "start": 885.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0014",
+  "query": "What is the three schema architecture in DBMS?",
+  "type": "conceptual",
+  "start": 930.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0015",
+  "query": "What is the logical level in the three schema architecture?",
+  "type": "definitional",
+  "start": 975.0,
+  "end": 1035.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0016",
+  "query": "What are the characteristics of the physical level in DBMS?",
+  "type": "conceptual",
+  "start": 1110.0,
+  "end": 1170.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0017",
+  "query": "What is a view in a database?",
+  "type": "definitional",
+  "start": 1185.0,
+  "end": 1215.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0019",
+  "query": "What is the purpose of creating views in a database?",
+  "type": "definitional",
+  "start": 1395.0,
+  "end": 1485.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0020",
+  "query": "What are the advantages of using views in a database?",
+  "type": "conceptual",
+  "start": 1455.0,
+  "end": 1500.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0022",
+  "query": "What does the physical level schema include?",
+  "type": "definitional",
+  "start": 1560.0,
+  "end": 1590.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0023",
+  "query": "What facilities does an RDBMS provide?",
+  "type": "conceptual",
+  "start": 1770.0,
+  "end": 1815.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0024",
+  "query": "How can database performance be tuned by accessing the physical layer?",
+  "type": "procedural",
+  "start": 1665.0,
+  "end": 1725.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0025",
+  "query": "What is physical data independence and why is it important in database management?",
+  "type": "definitional",
+  "start": 1815.0,
+  "end": 1875.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0027",
+  "query": "Why is physical data independence necessary for application programs?",
+  "type": "conceptual",
+  "start": 1980.0,
+  "end": 2070.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0028",
+  "query": "What role does the three schema architecture play in physical data independence?",
+  "type": "conceptual",
+  "start": 2070.0,
+  "end": 2160.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0029",
+  "query": "What is logical data independence?",
+  "type": "definitional",
+  "start": 2295.0,
+  "end": 2325.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0030",
+  "query": "How is physical data independence achieved?",
+  "type": "procedural",
+  "start": 2205.0,
+  "end": 2280.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0031",
+  "query": "Why is logical data independence important?",
+  "type": "conceptual",
+  "start": 2310.0,
+  "end": 2400.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0032",
+  "query": "How do changes in logical schema affect applications?",
+  "type": "conceptual",
+  "start": 2370.0,
+  "end": 2415.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0034",
+  "query": "What is a view in the context of logical data independence?",
+  "type": "definitional",
+  "start": 2415.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0035",
+  "query": "How is logical data independence achieved?",
+  "type": "procedural",
+  "start": 2415.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0036",
+  "query": "What is the three schema architecture?",
+  "type": "conceptual",
+  "start": 2475.0,
+  "end": 2520.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0037",
+  "query": "What are the functional requirements mentioned in the lecture?",
+  "type": "conceptual",
+  "start": 2670.0,
+  "end": 2730.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0038",
+  "query": "Which programming languages are used for application programs?",
+  "type": "definitional",
+  "start": 2715.0,
+  "end": 2760.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0039",
+  "query": "How do application programs interact with the database server?",
+  "type": "procedural",
+  "start": 2730.0,
+  "end": 2775.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "002_AAKUqHBuzk4",
+  "yt": "AAKUqHBuzk4",
+  "query_id": "Q0040",
+  "query": "What is the purpose of converting data models into an entity relationship model?",
+  "type": "conceptual",
+  "start": 2775.0,
+  "end": 2820.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0001",
+  "query": "What are the steps in developing a database system?",
+  "type": "conceptual",
+  "start": 15.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0002",
+  "query": "What are the two types of requirements in database system development?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 60.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0003",
+  "query": "How do we represent entities and associations in a database system?",
+  "type": "procedural",
+  "start": 30.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0005",
+  "query": "What are the initial steps to set up a database system?",
+  "type": "procedural",
+  "start": 300.0,
+  "end": 375.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0006",
+  "query": "What is the high-level conceptual model used for representing requirements?",
+  "type": "definitional",
+  "start": 315.0,
+  "end": 345.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0007",
+  "query": "Why is clarity in requirements important before building a system?",
+  "type": "conceptual",
+  "start": 360.0,
+  "end": 405.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0008",
+  "query": "What steps are involved in the design phase of a database system?",
+  "type": "procedural",
+  "start": 390.0,
+  "end": 465.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0009",
+  "query": "What is the structure of the database discussed in the lecture?",
+  "type": "definitional",
+  "start": 585.0,
+  "end": 630.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0010",
+  "query": "How does the library example illustrate the use of information systems?",
+  "type": "conceptual",
+  "start": 660.0,
+  "end": 720.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0011",
+  "query": "How do application programs interact with the database using SQL?",
+  "type": "procedural",
+  "start": 765.0,
+  "end": 825.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0012",
+  "query": "What role do DBMS vendors play in implementing SQL commands?",
+  "type": "definitional",
+  "start": 825.0,
+  "end": 870.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0013",
+  "query": "What functions does the DBMS provide for implementing SQL commands?",
+  "type": "definitional",
+  "start": 870.0,
+  "end": 930.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0014",
+  "query": "What are parametric users in the context of DBMS?",
+  "type": "definitional",
+  "start": 930.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0015",
+  "query": "What is a declarative language in database systems?",
+  "type": "conceptual",
+  "start": 1110.0,
+  "end": 1185.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0018",
+  "query": "What are the different ways to evaluate relational algebraic expressions?",
+  "type": "definitional",
+  "start": 1260.0,
+  "end": 1335.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0019",
+  "query": "How does the query optimizer improve the execution of relational algebraic expressions?",
+  "type": "procedural",
+  "start": 1305.0,
+  "end": 1380.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0020",
+  "query": "What is the role of the query optimizer in database systems?",
+  "type": "conceptual",
+  "start": 1335.0,
+  "end": 1395.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0021",
+  "query": "What is a transaction in database management?",
+  "type": "definitional",
+  "start": 1545.0,
+  "end": 1605.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0023",
+  "query": "Why is atomicity important in database transactions?",
+  "type": "conceptual",
+  "start": 1605.0,
+  "end": 1665.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0024",
+  "query": "What is a log used for in database transactions?",
+  "type": "definitional",
+  "start": 1785.0,
+  "end": 1860.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0026",
+  "query": "What is the role of a recovery manager in databases?",
+  "type": "conceptual",
+  "start": 1845.0,
+  "end": 1920.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0028",
+  "query": "What is the purpose of a buffer manager in a DBMS?",
+  "type": "definitional",
+  "start": 1935.0,
+  "end": 1995.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0029",
+  "query": "What are the various subsystems involved in a DBMS?",
+  "type": "conceptual",
+  "start": 2100.0,
+  "end": 2175.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0031",
+  "query": "What is the role of the query optimizer in processing SQL queries?",
+  "type": "conceptual",
+  "start": 2130.0,
+  "end": 2160.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "003_Co12LqzGpTA",
+  "yt": "Co12LqzGpTA",
+  "query_id": "Q0035",
+  "query": "Who are the Indian authors mentioned in the books?",
+  "type": "definitional",
+  "start": 2430.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0002",
+  "query": "Why are data models important in databases?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0003",
+  "query": "Who proposed the entity-relationship model?",
+  "type": "definitional",
+  "start": 75.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0004",
+  "query": "What are the key concepts in the entity-relationship model?",
+  "type": "conceptual",
+  "start": 285.0,
+  "end": 330.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0005",
+  "query": "What does the ER model offer in terms of facilities for database design?",
+  "type": "definitional",
+  "start": 285.0,
+  "end": 345.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0006",
+  "query": "What is the definition of an entity in the context of database models?",
+  "type": "definitional",
+  "start": 345.0,
+  "end": 390.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0007",
+  "query": "What is an entity set in database management systems?",
+  "type": "conceptual",
+  "start": 495.0,
+  "end": 570.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0008",
+  "query": "How are attributes used to capture information about entities in the ER model?",
+  "type": "procedural",
+  "start": 585.0,
+  "end": 645.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0009",
+  "query": "What are simple attributes in database modeling?",
+  "type": "definitional",
+  "start": 765.0,
+  "end": 840.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0010",
+  "query": "How do composite attributes differ from simple attributes?",
+  "type": "definitional",
+  "start": 870.0,
+  "end": 945.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0011",
+  "query": "What factors influence the choice of attributes for a database?",
+  "type": "procedural",
+  "start": 720.0,
+  "end": 750.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0012",
+  "query": "Can you provide examples of simple attributes?",
+  "type": "conceptual",
+  "start": 780.0,
+  "end": 810.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0013",
+  "query": "What are the components of a qualification attribute?",
+  "type": "definitional",
+  "start": 900.0,
+  "end": 930.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0014",
+  "query": "What is an example of a derived attribute?",
+  "type": "conceptual",
+  "start": 960.0,
+  "end": 990.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0015",
+  "query": "What is the difference between single-valued and multi-valued attributes?",
+  "type": "definitional",
+  "start": 1035.0,
+  "end": 1095.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0016",
+  "query": "What are the four possible combinations of attribute types?",
+  "type": "conceptual",
+  "start": 1155.0,
+  "end": 1185.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0017",
+  "query": "What is a composite attribute?",
+  "type": "definitional",
+  "start": 1200.0,
+  "end": 1230.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0018",
+  "query": "How are entities represented diagrammatically?",
+  "type": "conceptual",
+  "start": 1275.0,
+  "end": 1305.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0019",
+  "query": "What is the difference between composite and multivalued attributes?",
+  "type": "conceptual",
+  "start": 1320.0,
+  "end": 1350.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0020",
+  "query": "What is a derived attribute?",
+  "type": "definitional",
+  "start": 1410.0,
+  "end": 1440.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0021",
+  "query": "What is a domain in database management?",
+  "type": "definitional",
+  "start": 1500.0,
+  "end": 1530.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0022",
+  "query": "How are composite attributes defined?",
+  "type": "definitional",
+  "start": 1545.0,
+  "end": 1590.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0023",
+  "query": "What is a key attribute?",
+  "type": "definitional",
+  "start": 1725.0,
+  "end": 1755.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0024",
+  "query": "How do multivalued attributes work?",
+  "type": "conceptual",
+  "start": 1590.0,
+  "end": 1620.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0025",
+  "query": "What is a key in database management?",
+  "type": "definitional",
+  "start": 1800.0,
+  "end": 1830.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0026",
+  "query": "How do you determine a key in a database?",
+  "type": "procedural",
+  "start": 1935.0,
+  "end": 1995.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0027",
+  "query": "What are the main components of a database model?",
+  "type": "conceptual",
+  "start": 2055.0,
+  "end": 2115.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0028",
+  "query": "How do you design a database model?",
+  "type": "procedural",
+  "start": 1965.0,
+  "end": 1995.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0029",
+  "query": "What is a relationship in the relational model?",
+  "type": "definitional",
+  "start": 2100.0,
+  "end": 2130.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0030",
+  "query": "How do entities interact in a domain?",
+  "type": "conceptual",
+  "start": 2130.0,
+  "end": 2160.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0031",
+  "query": "Can you explain the Ramesh enrollment example?",
+  "type": "definitional",
+  "start": 2175.0,
+  "end": 2205.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0032",
+  "query": "What is the degree of a relationship?",
+  "type": "conceptual",
+  "start": 2310.0,
+  "end": 2340.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0033",
+  "query": "How are relationships represented in an entity-relationship diagram?",
+  "type": "conceptual",
+  "start": 2400.0,
+  "end": 2430.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0034",
+  "query": "What are the attributes shown around a relationship in an ER diagram?",
+  "type": "conceptual",
+  "start": 2415.0,
+  "end": 2445.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "004_5TU7zH0Z8ps",
+  "yt": "5TU7zH0Z8ps",
+  "query_id": "Q0035",
+  "query": "How do you indicate participation of entities in a relationship?",
+  "type": "procedural",
+  "start": 2430.0,
+  "end": 2460.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0001",
+  "query": "What is a relationship in database management?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 45.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0002",
+  "query": "What's the difference between binary and ternary relationships?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 60.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0003",
+  "query": "How do you represent relationships using a diamond box in diagrams?",
+  "type": "procedural",
+  "start": 60.0,
+  "end": 90.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0007",
+  "query": "What are some practical examples of one-to-one relationships in a database?",
+  "type": "conceptual",
+  "start": 375.0,
+  "end": 435.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0008",
+  "query": "What are the minimum requirements for an association between a course and a professor?",
+  "type": "definitional",
+  "start": 480.0,
+  "end": 510.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0009",
+  "query": "What is a many-to-one relationship in database modeling?",
+  "type": "conceptual",
+  "start": 555.0,
+  "end": 615.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0011",
+  "query": "How is a many-to-many relationship demonstrated in student-course enrollment?",
+  "type": "conceptual",
+  "start": 780.0,
+  "end": 840.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0012",
+  "query": "What example shows a sponsored project funded by the Department of Science and Technology?",
+  "type": "definitional",
+  "start": 870.0,
+  "end": 915.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0013",
+  "query": "Why do sponsors require at least two professors for a project?",
+  "type": "conceptual",
+  "start": 915.0,
+  "end": 960.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0014",
+  "query": "What is total participation in an ER diagram?",
+  "type": "definitional",
+  "start": 1125.0,
+  "end": 1185.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0015",
+  "query": "How do you represent partial participation in an ER model?",
+  "type": "procedural",
+  "start": 1155.0,
+  "end": 1185.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0016",
+  "query": "Can a professor work on multiple sponsored projects?",
+  "type": "conceptual",
+  "start": 945.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0017",
+  "query": "What is the policy regarding professors and departments in the Institute?",
+  "type": "definitional",
+  "start": 1185.0,
+  "end": 1245.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0018",
+  "query": "What does total participation mean in the professor-department relationship?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1290.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0019",
+  "query": "Why must every student have a guide according to the lecture?",
+  "type": "conceptual",
+  "start": 1290.0,
+  "end": 1335.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0020",
+  "query": "Why are constraints called structural constraints in database systems?",
+  "type": "definitional",
+  "start": 1395.0,
+  "end": 1470.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0021",
+  "query": "What is min max notation?",
+  "type": "definitional",
+  "start": 1500.0,
+  "end": 1560.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0022",
+  "query": "What is partial participation in min max notation?",
+  "type": "conceptual",
+  "start": 1530.0,
+  "end": 1590.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0023",
+  "query": "Can you give an example of min max notation in a many-to-one relationship?",
+  "type": "procedural",
+  "start": 1710.0,
+  "end": 1800.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0024",
+  "query": "Why is min max notation useful for capturing domain knowledge?",
+  "type": "conceptual",
+  "start": 1785.0,
+  "end": 1845.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0026",
+  "query": "What defines an attribute of an entity in a database?",
+  "type": "definitional",
+  "start": 1845.0,
+  "end": 1890.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0027",
+  "query": "How are attributes modeled for relationships like student-course?",
+  "type": "procedural",
+  "start": 1920.0,
+  "end": 1995.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0028",
+  "query": "Why can't certain attributes be migrated to the department entity?",
+  "type": "conceptual",
+  "start": 2025.0,
+  "end": 2085.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0029",
+  "query": "What is the percentage of time a professor devotes to a sponsored project?",
+  "type": "definitional",
+  "start": 2100.0,
+  "end": 2175.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0030",
+  "query": "What is a recursive relationship in databases?",
+  "type": "conceptual",
+  "start": 2190.0,
+  "end": 2250.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0031",
+  "query": "How do role names help in distinguishing participation in relationships?",
+  "type": "conceptual",
+  "start": 2265.0,
+  "end": 2340.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "005_9wPWupdoXGM",
+  "yt": "9wPWupdoXGM",
+  "query_id": "Q0032",
+  "query": "What is the meaning of a prerequisite in course relationships?",
+  "type": "definitional",
+  "start": 2310.0,
+  "end": 2355.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0001",
+  "query": "What is an entity in database management?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 45.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0002",
+  "query": "What is the difference between weak and strong entities?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 90.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0003",
+  "query": "What is a weak entity?",
+  "type": "definitional",
+  "start": 30.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0005",
+  "query": "What is a section in a course?",
+  "type": "definitional",
+  "start": 300.0,
+  "end": 345.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0007",
+  "query": "What is a partial key?",
+  "type": "definitional",
+  "start": 465.0,
+  "end": 540.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0010",
+  "query": "What is a partial key in the context of weak entities?",
+  "type": "definitional",
+  "start": 645.0,
+  "end": 690.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0011",
+  "query": "How is usage modeled as a weak entity in database systems?",
+  "type": "procedural",
+  "start": 720.0,
+  "end": 795.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0012",
+  "query": "What are the main constructs of the entity-relationship model?",
+  "type": "conceptual",
+  "start": 825.0,
+  "end": 885.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0014",
+  "query": "What is the structure of a department entity in the domain model?",
+  "type": "definitional",
+  "start": 930.0,
+  "end": 975.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0015",
+  "query": "What should be done when an attribute is not applicable for an entity?",
+  "type": "definitional",
+  "start": 1020.0,
+  "end": 1065.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0016",
+  "query": "How are prerequisites handled for courses in the database model?",
+  "type": "conceptual",
+  "start": 1110.0,
+  "end": 1125.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0017",
+  "query": "What are composite attributes in DBMS?",
+  "type": "definitional",
+  "start": 1200.0,
+  "end": 1230.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0018",
+  "query": "What is a key attribute in a department?",
+  "type": "definitional",
+  "start": 1230.0,
+  "end": 1260.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0020",
+  "query": "What is a many-to-many relationship?",
+  "type": "conceptual",
+  "start": 1440.0,
+  "end": 1470.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0021",
+  "query": "What is a many-to-many relationship in database design?",
+  "type": "conceptual",
+  "start": 1485.0,
+  "end": 1530.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0022",
+  "query": "What is a recursive relationship in databases?",
+  "type": "definitional",
+  "start": 1515.0,
+  "end": 1560.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0023",
+  "query": "Should 'offering' be an attribute or a relationship in a course-Department model?",
+  "type": "procedural",
+  "start": 1665.0,
+  "end": 1740.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0024",
+  "query": "When should information be modeled as an attribute vs. a relationship?",
+  "type": "conceptual",
+  "start": 1710.0,
+  "end": 1755.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0025",
+  "query": "What is the difference between modeling a classroom as an attribute versus an entity in database design?",
+  "type": "conceptual",
+  "start": 1800.0,
+  "end": 1875.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0027",
+  "query": "How do you model a section as a composite multivalued attribute in a database?",
+  "type": "procedural",
+  "start": 2025.0,
+  "end": 2070.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0030",
+  "query": "How are composite multivalued attributes modeled?",
+  "type": "definitional",
+  "start": 2130.0,
+  "end": 2190.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0031",
+  "query": "What is a ternary relationship in database modeling?",
+  "type": "conceptual",
+  "start": 2190.0,
+  "end": 2250.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0032",
+  "query": "Can you provide an example of a composite multivalued attribute?",
+  "type": "definitional",
+  "start": 2130.0,
+  "end": 2160.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0033",
+  "query": "Why are ternary relationships necessary in database management?",
+  "type": "conceptual",
+  "start": 2415.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0034",
+  "query": "What do binary relationships convey in the context of supply and usage?",
+  "type": "definitional",
+  "start": 2445.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0035",
+  "query": "How do binary relationships differ from ternary in implying supply?",
+  "type": "conceptual",
+  "start": 2415.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "006_IVyUx7HCls8",
+  "yt": "IVyUx7HCls8",
+  "query_id": "Q0036",
+  "query": "When should ternary relationships be used instead of binary?",
+  "type": "procedural",
+  "start": 2475.0,
+  "end": 2520.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0002",
+  "query": "Why are relational databases considered the default system?",
+  "type": "conceptual",
+  "start": 15.0,
+  "end": 90.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0003",
+  "query": "What were the database models used before relational data model?",
+  "type": "definitional",
+  "start": 45.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0004",
+  "query": "Who proposed the relational data model in the 1970s?",
+  "type": "definitional",
+  "start": 45.0,
+  "end": 90.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0005",
+  "query": "What is a data model in database management?",
+  "type": "conceptual",
+  "start": 315.0,
+  "end": 360.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0006",
+  "query": "How does the relational model represent data?",
+  "type": "conceptual",
+  "start": 345.0,
+  "end": 405.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0007",
+  "query": "What are attributes in a relational database?",
+  "type": "definitional",
+  "start": 375.0,
+  "end": 420.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0008",
+  "query": "What is the first normal form in relational databases?",
+  "type": "conceptual",
+  "start": 480.0,
+  "end": 555.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0009",
+  "query": "What is a tuple in a relation instance?",
+  "type": "definitional",
+  "start": 585.0,
+  "end": 630.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0010",
+  "query": "Why are there no duplicate rows in a relation instance?",
+  "type": "conceptual",
+  "start": 690.0,
+  "end": 735.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0011",
+  "query": "Why can't we have lists in a relation instance?",
+  "type": "definitional",
+  "start": 825.0,
+  "end": 855.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0012",
+  "query": "What is a key in a relation?",
+  "type": "definitional",
+  "start": 870.0,
+  "end": 930.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0014",
+  "query": "Why isn't roll number a key?",
+  "type": "conceptual",
+  "start": 945.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0015",
+  "query": "Can you add other attributes to a key?",
+  "type": "procedural",
+  "start": 1005.0,
+  "end": 1065.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0016",
+  "query": "Why must a key work in all instances?",
+  "type": "conceptual",
+  "start": 1080.0,
+  "end": 1170.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0018",
+  "query": "Can a relation have multiple keys?",
+  "type": "conceptual",
+  "start": 1260.0,
+  "end": 1305.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0020",
+  "query": "How can author name and title together form a key?",
+  "type": "procedural",
+  "start": 1380.0,
+  "end": 1455.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0021",
+  "query": "What is a super key in database management?",
+  "type": "definitional",
+  "start": 1485.0,
+  "end": 1530.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0022",
+  "query": "How is a minimal superkey defined?",
+  "type": "definitional",
+  "start": 1530.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0025",
+  "query": "What is a domain constraint in a database?",
+  "type": "definitional",
+  "start": 1785.0,
+  "end": 1815.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0026",
+  "query": "Can you give an example of a domain constraint?",
+  "type": "procedural",
+  "start": 1830.0,
+  "end": 1890.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0027",
+  "query": "What is a key constraint in a database?",
+  "type": "definitional",
+  "start": 1875.0,
+  "end": 1950.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0029",
+  "query": "What is a foreign key in a database?",
+  "type": "definitional",
+  "start": 2175.0,
+  "end": 2205.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0030",
+  "query": "How do foreign keys establish relationships between tables?",
+  "type": "conceptual",
+  "start": 2130.0,
+  "end": 2220.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0031",
+  "query": "Can you provide an example of a foreign key?",
+  "type": "conceptual",
+  "start": 2265.0,
+  "end": 2340.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0032",
+  "query": "How are foreign keys implemented in a database?",
+  "type": "procedural",
+  "start": 2385.0,
+  "end": 2430.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0035",
+  "query": "What is referential integrity?",
+  "type": "definitional",
+  "start": 2595.0,
+  "end": 2670.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0036",
+  "query": "What are the requirements of referential integrity?",
+  "type": "conceptual",
+  "start": 2670.0,
+  "end": 2715.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0038",
+  "query": "How does referential integrity prevent dangling references?",
+  "type": "conceptual",
+  "start": 2700.0,
+  "end": 2760.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "007_Z2Zx2G02aI4",
+  "yt": "Z2Zx2G02aI4",
+  "query_id": "Q0039",
+  "query": "Can you explain the example of a referential integrity violation?",
+  "type": "procedural",
+  "start": 2790.0,
+  "end": 2850.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0001",
+  "query": "What is a foreign key in database management?",
+  "type": "definitional",
+  "start": 0.0,
+  "end": 45.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0002",
+  "query": "How does referential integrity ensure data consistency?",
+  "type": "conceptual",
+  "start": 25.0,
+  "end": 55.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0004",
+  "query": "Why are key attributes underlined in relational schemes?",
+  "type": "definitional",
+  "start": 135.0,
+  "end": 165.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0006",
+  "query": "What are the attributes of the professor relation?",
+  "type": "definitional",
+  "start": 300.0,
+  "end": 345.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0009",
+  "query": "What makes an attribute a key in a database relation?",
+  "type": "definitional",
+  "start": 585.0,
+  "end": 660.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0010",
+  "query": "What is a prerequisite course in a database schema?",
+  "type": "definitional",
+  "start": 645.0,
+  "end": 705.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0012",
+  "query": "How can the same attribute name appear in multiple relations as a foreign key?",
+  "type": "conceptual",
+  "start": 870.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0013",
+  "query": "How does dot notation help in disambiguating attribute names in relational databases?",
+  "type": "conceptual",
+  "start": 885.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0016",
+  "query": "What is a relational schema diagram?",
+  "type": "conceptual",
+  "start": 990.0,
+  "end": 1095.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0017",
+  "query": "What is a query in the context of a database?",
+  "type": "definitional",
+  "start": 1200.0,
+  "end": 1245.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0018",
+  "query": "What role do relational algebra operators play in expressing database queries?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1275.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0022",
+  "query": "What does Sigma Theta notation represent in the Select operator?",
+  "type": "definitional",
+  "start": 1530.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0023",
+  "query": "How do you apply a condition using the Select operator?",
+  "type": "procedural",
+  "start": 1515.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0024",
+  "query": "Is the Select operator commutative?",
+  "type": "conceptual",
+  "start": 1620.0,
+  "end": 1710.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0025",
+  "query": "What are the basic conditions in selection operations?",
+  "type": "conceptual",
+  "start": 1815.0,
+  "end": 1862.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0026",
+  "query": "What logical operators are used to combine conditions?",
+  "type": "definitional",
+  "start": 1845.0,
+  "end": 1875.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0027",
+  "query": "How do you find professors named 'garita' in the example?",
+  "type": "procedural",
+  "start": 1965.0,
+  "end": 2025.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0028",
+  "query": "What is the method to query professors who joined between 80 and 85?",
+  "type": "conceptual",
+  "start": 2070.0,
+  "end": 2130.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0029",
+  "query": "What is the projection operator in relational algebra?",
+  "type": "definitional",
+  "start": 2145.0,
+  "end": 2220.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0030",
+  "query": "How does the projection operator work in database systems?",
+  "type": "procedural",
+  "start": 2145.0,
+  "end": 2220.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0031",
+  "query": "What is the purpose of the selection operator in relational algebra?",
+  "type": "conceptual",
+  "start": 2145.0,
+  "end": 2175.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0032",
+  "query": "What is the notation used for the projection operator?",
+  "type": "definitional",
+  "start": 2190.0,
+  "end": 2250.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0033",
+  "query": "What is a projection list in database operations?",
+  "type": "definitional",
+  "start": 2355.0,
+  "end": 2415.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0034",
+  "query": "Why does projecting without roll number cause information loss?",
+  "type": "conceptual",
+  "start": 2460.0,
+  "end": 2505.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0035",
+  "query": "How does including the key in the projection list affect the output size?",
+  "type": "procedural",
+  "start": 2580.0,
+  "end": 2610.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "008_eEIRQT6b4bo",
+  "yt": "eEIRQT6b4bo",
+  "query_id": "Q0036",
+  "query": "What will be covered in the next lecture after this session?",
+  "type": "conceptual",
+  "start": 2610.0,
+  "end": 2625.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0001",
+  "query": "What is relational algebra?",
+  "type": "conceptual",
+  "start": 15.0,
+  "end": 45.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0002",
+  "query": "What operators does relational algebra offer?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 60.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0004",
+  "query": "Why do students make mistakes in selection conditions?",
+  "type": "conceptual",
+  "start": 45.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0005",
+  "query": "What is Union compatibility in relational algebra?",
+  "type": "definitional",
+  "start": 345.0,
+  "end": 435.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0006",
+  "query": "What are the conditions required for two relations to be Union compatible?",
+  "type": "conceptual",
+  "start": 375.0,
+  "end": 450.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0007",
+  "query": "How do you determine if two relations can be combined using Union operation?",
+  "type": "procedural",
+  "start": 375.0,
+  "end": 450.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0008",
+  "query": "What determines the schema of the result when performing a Union operation?",
+  "type": "conceptual",
+  "start": 510.0,
+  "end": 585.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0009",
+  "query": "What is the definition of the Union operator in databases?",
+  "type": "definitional",
+  "start": 600.0,
+  "end": 660.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0010",
+  "query": "How is the Intersection operator defined in database operations?",
+  "type": "definitional",
+  "start": 645.0,
+  "end": 675.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0012",
+  "query": "What is the purpose of the Difference operator in set operations?",
+  "type": "conceptual",
+  "start": 660.0,
+  "end": 690.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0013",
+  "query": "What is the definition of the cross product in database operations?",
+  "type": "definitional",
+  "start": 885.0,
+  "end": 960.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0014",
+  "query": "How does the cross product combine tuples from two relations?",
+  "type": "procedural",
+  "start": 945.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0015",
+  "query": "Why is the cross product considered inefficient in some scenarios?",
+  "type": "conceptual",
+  "start": 1155.0,
+  "end": 1200.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0016",
+  "query": "In what context is the cross product used for data retrieval?",
+  "type": "conceptual",
+  "start": 990.0,
+  "end": 1050.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0017",
+  "query": "What is the purpose of the project operator in this lecture?",
+  "type": "procedural",
+  "start": 1200.0,
+  "end": 1245.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0018",
+  "query": "How does the project operator rename attributes?",
+  "type": "definitional",
+  "start": 1230.0,
+  "end": 1275.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0019",
+  "query": "What specific attributes are projected using the project operator?",
+  "type": "procedural",
+  "start": 1260.0,
+  "end": 1290.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0021",
+  "query": "What is the condition for a combination of tuples to be meaningful?",
+  "type": "definitional",
+  "start": 1500.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0022",
+  "query": "Why combining professors from different departments isn't useful?",
+  "type": "conceptual",
+  "start": 1500.0,
+  "end": 1560.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0023",
+  "query": "How do we ensure both tuples refer to the same department?",
+  "type": "procedural",
+  "start": 1530.0,
+  "end": 1605.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0024",
+  "query": "Why do we need to filter combinations after a cross-product?",
+  "type": "conceptual",
+  "start": 1785.0,
+  "end": 1815.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0025",
+  "query": "What is the rename operator in relational algebra?",
+  "type": "definitional",
+  "start": 1845.0,
+  "end": 1890.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0026",
+  "query": "How do you apply the rename operator in a query?",
+  "type": "procedural",
+  "start": 1860.0,
+  "end": 1920.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0027",
+  "query": "Why is the rename operator useful in organizing query thinking?",
+  "type": "conceptual",
+  "start": 1815.0,
+  "end": 1845.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0028",
+  "query": "What are the new names used in the rename operator example?",
+  "type": "procedural",
+  "start": 1875.0,
+  "end": 1905.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0030",
+  "query": "Why are meaningful names for intermediate relations important in relational algebra?",
+  "type": "definitional",
+  "start": 2160.0,
+  "end": 2220.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0031",
+  "query": "What is the purpose of the join operator introduced in the lecture?",
+  "type": "conceptual",
+  "start": 2340.0,
+  "end": 2400.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "009_lDtl3xN-wm8",
+  "yt": "lDtl3xN-wm8",
+  "query_id": "Q0032",
+  "query": "What does the row operator do in relational algebra?",
+  "type": "definitional",
+  "start": 2265.0,
+  "end": 2310.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0001",
+  "query": "What are temporary relations in query processing?",
+  "type": "definitional",
+  "start": 30.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0003",
+  "query": "Why is renaming necessary when using cross products?",
+  "type": "conceptual",
+  "start": 75.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0004",
+  "query": "What is the join operator and why is it used?",
+  "type": "definitional",
+  "start": 240.0,
+  "end": 315.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0005",
+  "query": "What is a join operation in databases?",
+  "type": "definitional",
+  "start": 315.0,
+  "end": 360.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0006",
+  "query": "What are the different types of join operations?",
+  "type": "conceptual",
+  "start": 345.0,
+  "end": 375.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0007",
+  "query": "How is the join condition structured in a join operation?",
+  "type": "procedural",
+  "start": 450.0,
+  "end": 540.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0008",
+  "query": "What is the schema of the result relation in a join?",
+  "type": "conceptual",
+  "start": 570.0,
+  "end": 600.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0010",
+  "query": "What is a theta join?",
+  "type": "conceptual",
+  "start": 645.0,
+  "end": 675.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0011",
+  "query": "How do you find the head of a department using joins?",
+  "type": "procedural",
+  "start": 720.0,
+  "end": 795.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0012",
+  "query": "What is the join condition used to link department and professor relations?",
+  "type": "conceptual",
+  "start": 735.0,
+  "end": 795.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0013",
+  "query": "What are the key attributes projected in the department example?",
+  "type": "definitional",
+  "start": 900.0,
+  "end": 930.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0014",
+  "query": "How is the cross product used when there's no join operation?",
+  "type": "procedural",
+  "start": 945.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0015",
+  "query": "What defines an equi-join in database operations?",
+  "type": "definitional",
+  "start": 975.0,
+  "end": 1035.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0016",
+  "query": "What is the notation used for natural joins?",
+  "type": "conceptual",
+  "start": 1035.0,
+  "end": 1080.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0019",
+  "query": "How do you perform a natural join between professor and teaching tables?",
+  "type": "procedural",
+  "start": 1260.0,
+  "end": 1305.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0021",
+  "query": "What is the division operator in relational algebra?",
+  "type": "definitional",
+  "start": 1470.0,
+  "end": 1560.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0022",
+  "query": "What unique property do tuples in R-s have for the division operator?",
+  "type": "conceptual",
+  "start": 1500.0,
+  "end": 1545.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0025",
+  "query": "What is the result of projecting the relation on CD?",
+  "type": "conceptual",
+  "start": 1770.0,
+  "end": 1815.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0026",
+  "query": "Why is C2D2 not included in the division result?",
+  "type": "definitional",
+  "start": 1815.0,
+  "end": 1875.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0027",
+  "query": "What is the definition of the division operator?",
+  "type": "definitional",
+  "start": 1875.0,
+  "end": 1935.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0028",
+  "query": "How is the division operator applied to enrollment data?",
+  "type": "procedural",
+  "start": 2040.0,
+  "end": 2100.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0030",
+  "query": "How do you get the course IDs of all courses offered by the computer science department?",
+  "type": "procedural",
+  "start": 2130.0,
+  "end": 2205.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0031",
+  "query": "What is the purpose of the division operator in this context?",
+  "type": "conceptual",
+  "start": 2205.0,
+  "end": 2280.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0032",
+  "query": "What are the relational algebra operators introduced in this lecture?",
+  "type": "definitional",
+  "start": 2355.0,
+  "end": 2385.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0033",
+  "query": "What are the minimal set of operators in relational algebra?",
+  "type": "definitional",
+  "start": 2385.0,
+  "end": 2445.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "010_RlgvdfNqPhc",
+  "yt": "RlgvdfNqPhc",
+  "query_id": "Q0036",
+  "query": "Is division an essential operator in relational algebra?",
+  "type": "definitional",
+  "start": 2460.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0001",
+  "query": "What are the main relational algebra operators discussed in the lecture?",
+  "type": "definitional",
+  "start": 30.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0002",
+  "query": "Why are the five operators (Select, Project, Cross-product, Union, Difference) considered essential in relational algebra?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0006",
+  "query": "Why does the initial query for students without grades not work?",
+  "type": "conceptual",
+  "start": 465.0,
+  "end": 525.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0007",
+  "query": "How can I accurately retrieve roll numbers of students with no grades?",
+  "type": "procedural",
+  "start": 555.0,
+  "end": 615.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0008",
+  "query": "What method should be used to exclude students with any grade?",
+  "type": "procedural",
+  "start": 585.0,
+  "end": 645.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0009",
+  "query": "How do you use set difference to find students without an E grade?",
+  "type": "procedural",
+  "start": 600.0,
+  "end": 675.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0011",
+  "query": "How to find departments with no lady professors using set operations?",
+  "type": "procedural",
+  "start": 690.0,
+  "end": 750.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0012",
+  "query": "When do you need to use multiple relations in a query?",
+  "type": "conceptual",
+  "start": 810.0,
+  "end": 870.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0014",
+  "query": "What is the process of performing a natural join in relational algebra?",
+  "type": "procedural",
+  "start": 975.0,
+  "end": 1035.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0015",
+  "query": "Why is attribute renaming required when joining tables?",
+  "type": "conceptual",
+  "start": 1035.0,
+  "end": 1065.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0017",
+  "query": "What is the difference between direct and indirect prerequisites?",
+  "type": "conceptual",
+  "start": 1185.0,
+  "end": 1245.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0018",
+  "query": "How do you get level one prerequisites?",
+  "type": "procedural",
+  "start": 1245.0,
+  "end": 1305.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0019",
+  "query": "How do you get second level prerequisites using relational algebra?",
+  "type": "procedural",
+  "start": 1320.0,
+  "end": 1395.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0020",
+  "query": "How do you find level two prerequisites?",
+  "type": "procedural",
+  "start": 1380.0,
+  "end": 1470.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0021",
+  "query": "Can you explain the example with Jon and supervisors?",
+  "type": "definitional",
+  "start": 1500.0,
+  "end": 1545.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0022",
+  "query": "What is transitive closure in the context of prerequisites?",
+  "type": "conceptual",
+  "start": 1545.0,
+  "end": 1605.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0023",
+  "query": "What are inner joins in relational algebra?",
+  "type": "definitional",
+  "start": 1635.0,
+  "end": 1695.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0025",
+  "query": "What is a left outer join and how does it handle unmatched tuples?",
+  "type": "definitional",
+  "start": 1785.0,
+  "end": 1830.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0026",
+  "query": "How does a right outer join differ from a left outer join?",
+  "type": "conceptual",
+  "start": 1860.0,
+  "end": 1890.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0027",
+  "query": "How are students without advisors handled in a left outer join?",
+  "type": "procedural",
+  "start": 1965.0,
+  "end": 2025.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0028",
+  "query": "What does a full outer join accomplish in database joins?",
+  "type": "conceptual",
+  "start": 2085.0,
+  "end": 2145.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "011_Kmp76uRHz9c",
+  "yt": "Kmp76uRHz9c",
+  "query_id": "Q0032",
+  "query": "Why aren't aggregations part of relational algebra?",
+  "type": "conceptual",
+  "start": 2235.0,
+  "end": 2295.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0001",
+  "query": "What is the main focus of this lecture?",
+  "type": "conceptual",
+  "start": 45.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0002",
+  "query": "What is an ER model?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 45.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0007",
+  "query": "How to handle composite attributes during table creation?",
+  "type": "procedural",
+  "start": 315.0,
+  "end": 375.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0008",
+  "query": "How to convert weak entity sets into tables?",
+  "type": "procedural",
+  "start": 495.0,
+  "end": 555.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0010",
+  "query": "How do you determine the primary key for a weak entity?",
+  "type": "procedural",
+  "start": 555.0,
+  "end": 630.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0012",
+  "query": "Can you provide an example of a weak entity owned by a strong entity?",
+  "type": "conceptual",
+  "start": 750.0,
+  "end": 780.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0013",
+  "query": "What are foreign key attributes in weak entities?",
+  "type": "definitional",
+  "start": 885.0,
+  "end": 915.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0014",
+  "query": "How are multivalued attributes handled in relational models?",
+  "type": "procedural",
+  "start": 960.0,
+  "end": 1035.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0015",
+  "query": "Why is a separate table needed for multivalued attributes?",
+  "type": "conceptual",
+  "start": 1080.0,
+  "end": 1125.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0016",
+  "query": "What is the primary key in the relation for multivalued attributes?",
+  "type": "definitional",
+  "start": 1065.0,
+  "end": 1125.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0017",
+  "query": "How to handle multivalued attributes in database design?",
+  "type": "conceptual",
+  "start": 1155.0,
+  "end": 1230.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0019",
+  "query": "How to implement a lookup table for relationships?",
+  "type": "procedural",
+  "start": 1260.0,
+  "end": 1320.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0020",
+  "query": "What is the example with student and hostel room entities?",
+  "type": "conceptual",
+  "start": 1410.0,
+  "end": 1485.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0021",
+  "query": "What are the attributes of the student entity in the database design?",
+  "type": "definitional",
+  "start": 1500.0,
+  "end": 1530.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0022",
+  "query": "How is a foreign key added to handle a one-to-one relationship?",
+  "type": "procedural",
+  "start": 1530.0,
+  "end": 1590.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0024",
+  "query": "Why aren't the student and hostel room relations merged in this design?",
+  "type": "definitional",
+  "start": 1740.0,
+  "end": 1800.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0025",
+  "query": "What is the lookup table approach in database design?",
+  "type": "conceptual",
+  "start": 1800.0,
+  "end": 1875.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0027",
+  "query": "How do you handle a one-to-many relationship in a relational database?",
+  "type": "procedural",
+  "start": 1875.0,
+  "end": 1935.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0030",
+  "query": "How do you handle many-to-many relationships in databases?",
+  "type": "procedural",
+  "start": 2160.0,
+  "end": 2235.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0031",
+  "query": "What is a many-to-many relationship example?",
+  "type": "definitional",
+  "start": 2265.0,
+  "end": 2295.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0032",
+  "query": "What is a lookup table in database design?",
+  "type": "conceptual",
+  "start": 2370.0,
+  "end": 2430.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0033",
+  "query": "What is a cross-reference relation in database systems?",
+  "type": "definitional",
+  "start": 2370.0,
+  "end": 2430.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0035",
+  "query": "What are recursive relationships and how are they managed?",
+  "type": "conceptual",
+  "start": 2460.0,
+  "end": 2565.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "012_balW7pT7qP0",
+  "yt": "balW7pT7qP0",
+  "query_id": "Q0036",
+  "query": "How can the cross-reference table approach be generalized to other relationships?",
+  "type": "conceptual",
+  "start": 2625.0,
+  "end": 2685.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0001",
+  "query": "What is relational calculus?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 45.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0003",
+  "query": "What is procedural programming?",
+  "type": "definitional",
+  "start": 75.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0004",
+  "query": "What is the inspiration behind SQL's query portion?",
+  "type": "conceptual",
+  "start": 240.0,
+  "end": 270.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0007",
+  "query": "Can you provide an example of a predicate?",
+  "type": "definitional",
+  "start": 570.0,
+  "end": 615.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0011",
+  "query": "What does CWA stand for in database theory?",
+  "type": "definitional",
+  "start": 765.0,
+  "end": 795.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0013",
+  "query": "What is tuple relational calculus?",
+  "type": "conceptual",
+  "start": 900.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0015",
+  "query": "What are free variables in predicate logic expressions?",
+  "type": "definitional",
+  "start": 1155.0,
+  "end": 1185.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0016",
+  "query": "How is a tuple relational calculus query structured?",
+  "type": "procedural",
+  "start": 1080.0,
+  "end": 1155.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0017",
+  "query": "What is the structure of the student schema discussed in the lecture?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1245.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0019",
+  "query": "What are the specific conditions used to filter students in the example query?",
+  "type": "conceptual",
+  "start": 1245.0,
+  "end": 1290.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0020",
+  "query": "How is the query interpreted in terms of variable assignments and conditions?",
+  "type": "conceptual",
+  "start": 1380.0,
+  "end": 1455.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0022",
+  "query": "What are atomic expressions in tuple relational calculus?",
+  "type": "definitional",
+  "start": 1560.0,
+  "end": 1635.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0024",
+  "query": "What are composite expressions in tuple relational calculus?",
+  "type": "conceptual",
+  "start": 1665.0,
+  "end": 1695.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0025",
+  "query": "What is a free variable in predicate logic?",
+  "type": "definitional",
+  "start": 1815.0,
+  "end": 1845.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0026",
+  "query": "What is the difference between free and bound variables?",
+  "type": "conceptual",
+  "start": 1830.0,
+  "end": 1860.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0027",
+  "query": "How do you handle variable scoping in logic formulas?",
+  "type": "procedural",
+  "start": 1860.0,
+  "end": 1890.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0030",
+  "query": "How is result production similar to projection in relational algebra?",
+  "type": "conceptual",
+  "start": 2160.0,
+  "end": 2190.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0031",
+  "query": "Can you explain the example query for finding girls in the math department?",
+  "type": "procedural",
+  "start": 2235.0,
+  "end": 2265.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0032",
+  "query": "What distinguishes free variables from bound variables in queries?",
+  "type": "definitional",
+  "start": 2280.0,
+  "end": 2325.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0033",
+  "query": "How is the join condition between s and D determined in the lecture?",
+  "type": "conceptual",
+  "start": 2355.0,
+  "end": 2415.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0034",
+  "query": "What are the specific conditions required for a valid student-D combination?",
+  "type": "definitional",
+  "start": 2445.0,
+  "end": 2520.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0035",
+  "query": "How do we retrieve roll number and name from the query result?",
+  "type": "procedural",
+  "start": 2505.0,
+  "end": 2535.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "013_V2iBuOtX458",
+  "yt": "V2iBuOtX458",
+  "query_id": "Q0036",
+  "query": "What is the relationship between relational algebra and relational calculus in query formulation?",
+  "type": "conceptual",
+  "start": 2580.0,
+  "end": 2640.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0001",
+  "query": "What is tuple relational calculus?",
+  "type": "conceptual",
+  "start": 15.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0002",
+  "query": "How is predicate logic applied in relational calculus?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0003",
+  "query": "What is the closed world assumption in relational calculus?",
+  "type": "definitional",
+  "start": 75.0,
+  "end": 120.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0004",
+  "query": "How do you interpret relation names as predicates?",
+  "type": "procedural",
+  "start": 75.0,
+  "end": 120.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0006",
+  "query": "What are the two variables required in relational calculus for this query?",
+  "type": "definitional",
+  "start": 360.0,
+  "end": 435.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0008",
+  "query": "Why are three variables needed for the Mahesh course query?",
+  "type": "conceptual",
+  "start": 570.0,
+  "end": 630.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0009",
+  "query": "How to express enrollment relations with three variables?",
+  "type": "conceptual",
+  "start": 600.0,
+  "end": 675.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0012",
+  "query": "How to exclude students not enrolled in any course?",
+  "type": "conceptual",
+  "start": 795.0,
+  "end": 855.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0013",
+  "query": "What is the definition of implication in logical formulas?",
+  "type": "definitional",
+  "start": 900.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0014",
+  "query": "How do you apply implication to find students with all S grades?",
+  "type": "procedural",
+  "start": 945.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0015",
+  "query": "Why are students with all S grades included in the result?",
+  "type": "conceptual",
+  "start": 1080.0,
+  "end": 1155.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0016",
+  "query": "Why aren't students with non-S grades included in the result?",
+  "type": "conceptual",
+  "start": 1140.0,
+  "end": 1230.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0018",
+  "query": "How is the query for students enrolled in courses taught by their advisor structured?",
+  "type": "conceptual",
+  "start": 1305.0,
+  "end": 1380.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0019",
+  "query": "What defines the free variable in the department query about courses taught in the current semester?",
+  "type": "definitional",
+  "start": 1380.0,
+  "end": 1440.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0022",
+  "query": "How to formulate a query for students enrolled in all courses taught by Professor Ramanujan?",
+  "type": "procedural",
+  "start": 1515.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0023",
+  "query": "What is the purpose of the implication in the query structure discussed?",
+  "type": "conceptual",
+  "start": 1515.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0024",
+  "query": "What does the left-hand side of the query represent in the example?",
+  "type": "definitional",
+  "start": 1620.0,
+  "end": 1680.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0025",
+  "query": "What is the syntax of Tuple Relational Calculus and how does it allow logical expressions?",
+  "type": "definitional",
+  "start": 1800.0,
+  "end": 1860.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0026",
+  "query": "Why does using negation in Tuple Relational Calculus lead to infinite results?",
+  "type": "conceptual",
+  "start": 1845.0,
+  "end": 1920.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0027",
+  "query": "What distinguishes safe from unsafe Tuple Relational Calculus expressions?",
+  "type": "definitional",
+  "start": 1920.0,
+  "end": 1995.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0028",
+  "query": "What types of queries cannot be expressed in Tuple Relational Calculus or relational algebra?",
+  "type": "conceptual",
+  "start": 2055.0,
+  "end": 2100.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0033",
+  "query": "How does relational calculus check for prerequisites in a data mining course?",
+  "type": "conceptual",
+  "start": 2385.0,
+  "end": 2460.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0034",
+  "query": "How do you verify if a course is a prerequisite using relational calculus?",
+  "type": "procedural",
+  "start": 2415.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "014_GpN1qp-qtjw",
+  "yt": "GpN1qp-qtjw",
+  "query_id": "Q0035",
+  "query": "What defines a prerequisite in the context of relational calculus for data mining?",
+  "type": "definitional",
+  "start": 2490.0,
+  "end": 2535.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0005",
+  "query": "What is the importance of standards in ensuring interoperability between DBMS vendors?",
+  "type": "conceptual",
+  "start": 270.0,
+  "end": 315.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0006",
+  "query": "What are the portability issues associated with vendor-specific features in DBMS?",
+  "type": "definitional",
+  "start": 375.0,
+  "end": 435.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0007",
+  "query": "When was the SQL standard first established?",
+  "type": "definitional",
+  "start": 510.0,
+  "end": 540.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0008",
+  "query": "How have SQL standards evolved to address XML and multimedia data handling?",
+  "type": "conceptual",
+  "start": 555.0,
+  "end": 630.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0011",
+  "query": "Where can you find information about SQL components in reference manuals?",
+  "type": "definitional",
+  "start": 660.0,
+  "end": 690.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0012",
+  "query": "What are the SQL commands for creating a table?",
+  "type": "procedural",
+  "start": 855.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0016",
+  "query": "What are the different numeric data types in SQL?",
+  "type": "definitional",
+  "start": 990.0,
+  "end": 1020.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0017",
+  "query": "What is a foreign key in database constraints?",
+  "type": "definitional",
+  "start": 1185.0,
+  "end": 1260.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0018",
+  "query": "What is referential integrity in databases?",
+  "type": "conceptual",
+  "start": 1275.0,
+  "end": 1320.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0019",
+  "query": "What actions are taken when a referential integrity violation occurs?",
+  "type": "procedural",
+  "start": 1485.0,
+  "end": 1545.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0020",
+  "query": "Which attributes are involved in a foreign key relationship?",
+  "type": "definitional",
+  "start": 1200.0,
+  "end": 1260.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0021",
+  "query": "What are the three possible actions for handling foreign key violations when a referenced tuple is deleted or updated?",
+  "type": "definitional",
+  "start": 1500.0,
+  "end": 1530.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0022",
+  "query": "How does the 'set default' action handle foreign key updates or deletions?",
+  "type": "procedural",
+  "start": 1590.0,
+  "end": 1650.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0023",
+  "query": "What does the 'cascade' option do in referential integrity constraints?",
+  "type": "procedural",
+  "start": 1650.0,
+  "end": 1695.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0025",
+  "query": "What is on delete set null in referential integrity?",
+  "type": "definitional",
+  "start": 1815.0,
+  "end": 1845.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0026",
+  "query": "How does on update cascade work in databases?",
+  "type": "procedural",
+  "start": 1845.0,
+  "end": 1905.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0028",
+  "query": "What happens when a department is closed in a database?",
+  "type": "conceptual",
+  "start": 1800.0,
+  "end": 1845.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0029",
+  "query": "What is ON DELETE CASCADE in databases?",
+  "type": "definitional",
+  "start": 2085.0,
+  "end": 2175.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0031",
+  "query": "How do you set up ON DELETE CASCADE for dependents?",
+  "type": "procedural",
+  "start": 2145.0,
+  "end": 2175.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0032",
+  "query": "How do you modify a schema by adding an attribute?",
+  "type": "procedural",
+  "start": 2190.0,
+  "end": 2220.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0033",
+  "query": "Why is it important to check if an attribute is being used before deleting it?",
+  "type": "conceptual",
+  "start": 2400.0,
+  "end": 2430.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "015_QYd6ZjHpzBg",
+  "yt": "QYd6ZjHpzBg",
+  "query_id": "Q0034",
+  "query": "What happens when you use the 'restrict' option in a drop command?",
+  "type": "procedural",
+  "start": 2415.0,
+  "end": 2445.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0002",
+  "query": "What are the fundamental ideas covered in SQL?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 60.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0004",
+  "query": "What is the difference between relational algebra and relational calculus?",
+  "type": "conceptual",
+  "start": 75.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0006",
+  "query": "What is the relational algebra expression equivalent to the SQL query?",
+  "type": "definitional",
+  "start": 315.0,
+  "end": 375.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0007",
+  "query": "How does the cross product of all relations work in this context?",
+  "type": "procedural",
+  "start": 315.0,
+  "end": 375.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0008",
+  "query": "What is the purpose of the projection in the SQL query?",
+  "type": "conceptual",
+  "start": 420.0,
+  "end": 465.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0009",
+  "query": "What is the difference between SQL query results and relations in terms of duplicate rows?",
+  "type": "conceptual",
+  "start": 600.0,
+  "end": 660.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0010",
+  "query": "How does the DISTINCT keyword in SQL remove duplicate rows from a query result?",
+  "type": "definitional",
+  "start": 645.0,
+  "end": 690.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0011",
+  "query": "What is the correct syntax to use the DISTINCT keyword in a SELECT clause?",
+  "type": "procedural",
+  "start": 660.0,
+  "end": 690.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0012",
+  "query": "Why are duplicate rows retained in SQL results when using aggregate functions?",
+  "type": "conceptual",
+  "start": 690.0,
+  "end": 765.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0013",
+  "query": "How do I write a query to find women students in the department?",
+  "type": "procedural",
+  "start": 870.0,
+  "end": 930.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0014",
+  "query": "What is the condition to select professors in the CS department joined after 1999?",
+  "type": "procedural",
+  "start": 1000.0,
+  "end": 1020.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0016",
+  "query": "What is the purpose of renaming attributes in the select clause using 'as'?",
+  "type": "definitional",
+  "start": 1185.0,
+  "end": 1215.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0018",
+  "query": "How do you handle duplicate relations in the FROM clause during joins?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1245.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0019",
+  "query": "What conditions must be satisfied to ensure a student is linked to their correct advisor?",
+  "type": "conceptual",
+  "start": 1260.0,
+  "end": 1305.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0020",
+  "query": "Why is the department table required when retrieving professor information for CSE students?",
+  "type": "definitional",
+  "start": 1395.0,
+  "end": 1455.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0021",
+  "query": "What are subqueries in SQL?",
+  "type": "definitional",
+  "start": 1560.0,
+  "end": 1635.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0022",
+  "query": "What are the advantages of using subqueries?",
+  "type": "conceptual",
+  "start": 1620.0,
+  "end": 1680.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0026",
+  "query": "Why is there a type mismatch in the subquery example?",
+  "type": "definitional",
+  "start": 1830.0,
+  "end": 1890.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0027",
+  "query": "How does SQL handle type mismatches in subqueries?",
+  "type": "procedural",
+  "start": 1875.0,
+  "end": 1935.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0028",
+  "query": "What is typecasting in the context of subqueries?",
+  "type": "conceptual",
+  "start": 1920.0,
+  "end": 1965.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0030",
+  "query": "What is the example query for finding senior-most professors?",
+  "type": "definitional",
+  "start": 2175.0,
+  "end": 2235.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0032",
+  "query": "How does the ANY operator work in set comparisons?",
+  "type": "procedural",
+  "start": 2310.0,
+  "end": 2355.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0033",
+  "query": "What is the shorthand for 'equal to any' in SQL?",
+  "type": "definitional",
+  "start": 2385.0,
+  "end": 2430.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0034",
+  "query": "Why is using 'not in' considered dangerous in SQL?",
+  "type": "conceptual",
+  "start": 2490.0,
+  "end": 2550.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0035",
+  "query": "Can the 'in' operator be used with multiple attributes?",
+  "type": "procedural",
+  "start": 2550.0,
+  "end": 2610.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "016_9oAWVvUfa-E",
+  "yt": "9oAWVvUfa-E",
+  "query_id": "Q0036",
+  "query": "What is the structure of SQL queries emphasized in the lecture?",
+  "type": "conceptual",
+  "start": 2610.0,
+  "end": 2670.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0001",
+  "query": "What are subqueries or nested queries in SQL?",
+  "type": "definitional",
+  "start": 15.0,
+  "end": 60.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0002",
+  "query": "What's the difference between correlated and uncorrelated subqueries?",
+  "type": "conceptual",
+  "start": 240.0,
+  "end": 315.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0003",
+  "query": "How do you use results from a subquery in an outer query?",
+  "type": "procedural",
+  "start": 45.0,
+  "end": 120.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0004",
+  "query": "What operators are used to compare subquery results?",
+  "type": "conceptual",
+  "start": 60.0,
+  "end": 120.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0005",
+  "query": "What is a correlated subquery and why does it need to be recomputed for each row?",
+  "type": "definitional",
+  "start": 255.0,
+  "end": 315.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0006",
+  "query": "How can subquery results be reused to optimize performance?",
+  "type": "procedural",
+  "start": 315.0,
+  "end": 360.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0007",
+  "query": "Why is checking the advisor's gender relevant in the example?",
+  "type": "conceptual",
+  "start": 345.0,
+  "end": 405.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0008",
+  "query": "What does the nested query in the example produce?",
+  "type": "definitional",
+  "start": 495.0,
+  "end": 555.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0009",
+  "query": "What is an uncorrelated subquery in SQL?",
+  "type": "conceptual",
+  "start": 585.0,
+  "end": 660.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0010",
+  "query": "What is the EXISTS operator in SQL?",
+  "type": "definitional",
+  "start": 660.0,
+  "end": 735.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0012",
+  "query": "How does the EXISTS operator determine if a subquery has results?",
+  "type": "conceptual",
+  "start": 825.0,
+  "end": 885.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0015",
+  "query": "How do you use NOT EXISTS to find departments without four-credit courses?",
+  "type": "procedural",
+  "start": 1125.0,
+  "end": 1200.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0016",
+  "query": "How are existential quantified predicates handled in SQL using EXISTS?",
+  "type": "conceptual",
+  "start": 1200.0,
+  "end": 1245.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0017",
+  "query": "How to handle universal quantifiers in SQL queries?",
+  "type": "procedural",
+  "start": 1260.0,
+  "end": 1350.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0018",
+  "query": "Why do we use existential quantifiers for universal conditions?",
+  "type": "definitional",
+  "start": 1320.0,
+  "end": 1350.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0020",
+  "query": "What is the direct translation of the condition using implications?",
+  "type": "procedural",
+  "start": 1440.0,
+  "end": 1515.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0021",
+  "query": "How to translate a query using universal quantification in predicate logic?",
+  "type": "conceptual",
+  "start": 1515.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0022",
+  "query": "What is the SQL query to find students enrolled in all courses taught by Professor Rama?",
+  "type": "definitional",
+  "start": 1560.0,
+  "end": 1635.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0023",
+  "query": "How to write a SELECT statement to retrieve all attributes from the teaching relation?",
+  "type": "procedural",
+  "start": 1620.0,
+  "end": 1650.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0024",
+  "query": "What is the purpose of the sub-query checking for unenrolled courses in the lecture?",
+  "type": "conceptual",
+  "start": 1725.0,
+  "end": 1785.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0025",
+  "query": "Why is taking sample values important?",
+  "type": "conceptual",
+  "start": 1800.0,
+  "end": 1830.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0026",
+  "query": "How to simulate course combinations with paper and pencil?",
+  "type": "procedural",
+  "start": 1830.0,
+  "end": 1860.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0028",
+  "query": "How to check if a student has all prerequisites?",
+  "type": "procedural",
+  "start": 1935.0,
+  "end": 1965.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0033",
+  "query": "How to get students not enrolled in a course?",
+  "type": "procedural",
+  "start": 2385.0,
+  "end": 2415.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "017_CPcAX8CsiGo",
+  "yt": "CPcAX8CsiGo",
+  "query_id": "Q0036",
+  "query": "Where to find exercises?",
+  "type": "conceptual",
+  "start": 2445.0,
+  "end": 2475.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0001",
+  "query": "What is the difference between union and union all in SQL?",
+  "type": "definitional",
+  "start": 45.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0002",
+  "query": "What are the five aggregate functions available in SQL?",
+  "type": "conceptual",
+  "start": 180.0,
+  "end": 240.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0003",
+  "query": "How do you use the distinct keyword with aggregate functions like average?",
+  "type": "procedural",
+  "start": 255.0,
+  "end": 300.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0004",
+  "query": "What is the purpose of aggregate functions in SQL?",
+  "type": "conceptual",
+  "start": 120.0,
+  "end": 180.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0005",
+  "query": "What does the COUNT function do in SQL?",
+  "type": "definitional",
+  "start": 300.0,
+  "end": 330.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0007",
+  "query": "How do you calculate the total number of students and their average marks in computer science?",
+  "type": "procedural",
+  "start": 405.0,
+  "end": 480.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0008",
+  "query": "How do you find the maximum, minimum, and average marks of students from Hyderabad?",
+  "type": "procedural",
+  "start": 555.0,
+  "end": 600.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0011",
+  "query": "Why can't we use aggregate functions with non-grouping attributes?",
+  "type": "definitional",
+  "start": 705.0,
+  "end": 780.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0014",
+  "query": "What are grouping attributes in a query?",
+  "type": "definitional",
+  "start": 930.0,
+  "end": 990.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0016",
+  "query": "What is included in the output of a grouped query?",
+  "type": "conceptual",
+  "start": 1095.0,
+  "end": 1155.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0017",
+  "query": "How does grouping by city create 4 distinct groups in the example?",
+  "type": "conceptual",
+  "start": 1170.0,
+  "end": 1230.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0018",
+  "query": "What happens when you add sex as another grouping attribute along with city?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1260.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0019",
+  "query": "What is the purpose of the group by clause in the SQL query example?",
+  "type": "definitional",
+  "start": 1275.0,
+  "end": 1335.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0022",
+  "query": "What is the purpose of the HAVING clause in SQL queries?",
+  "type": "conceptual",
+  "start": 1680.0,
+  "end": 1725.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0023",
+  "query": "Why can't the WHERE clause be used to filter aggregated results?",
+  "type": "conceptual",
+  "start": 1770.0,
+  "end": 1830.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0024",
+  "query": "What is the schema of the output when grouping by department and counting 4-credit courses?",
+  "type": "definitional",
+  "start": 1620.0,
+  "end": 1680.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0025",
+  "query": "What is the HAVING clause in SQL?",
+  "type": "definitional",
+  "start": 1800.0,
+  "end": 1860.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0026",
+  "query": "How do you use the HAVING clause with GROUP BY?",
+  "type": "procedural",
+  "start": 1845.0,
+  "end": 1935.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0028",
+  "query": "What's the difference between WHERE and HAVING clauses?",
+  "type": "conceptual",
+  "start": 1935.0,
+  "end": 1995.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0029",
+  "query": "What is the LIKE operator used for in SQL pattern matching?",
+  "type": "conceptual",
+  "start": 2145.0,
+  "end": 2190.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0030",
+  "query": "How do % and _ symbols function in SQL pattern matching examples?",
+  "type": "definitional",
+  "start": 2160.0,
+  "end": 2235.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0031",
+  "query": "How can explicit join conditions be specified in the FROM clause of an SQL query?",
+  "type": "procedural",
+  "start": 2325.0,
+  "end": 2400.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0032",
+  "query": "What is the purpose of an escape character in SQL pattern matching?",
+  "type": "definitional",
+  "start": 2235.0,
+  "end": 2280.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0033",
+  "query": "What is the purpose of outer joins in SQL?",
+  "type": "conceptual",
+  "start": 2385.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0035",
+  "query": "How do you specify a left outer join in SQL?",
+  "type": "definitional",
+  "start": 2415.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "018_PVE4e7_fU0U",
+  "yt": "PVE4e7_fU0U",
+  "query_id": "Q0036",
+  "query": "When should subqueries be used for outer joins?",
+  "type": "conceptual",
+  "start": 2445.0,
+  "end": 2505.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0001",
+  "query": "What is a view in database management?",
+  "type": "definitional",
+  "start": 30.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0002",
+  "query": "What is the view level schema in the 3 schema architecture?",
+  "type": "conceptual",
+  "start": 30.0,
+  "end": 90.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0003",
+  "query": "Why are views used for data hiding?",
+  "type": "conceptual",
+  "start": 45.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0005",
+  "query": "What are the different ways to implement a view in a database?",
+  "type": "conceptual",
+  "start": 315.0,
+  "end": 405.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0006",
+  "query": "What is a materialized view and how does it differ from an on-demand view?",
+  "type": "definitional",
+  "start": 375.0,
+  "end": 450.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0008",
+  "query": "When is it better to compute a view on demand versus materializing it?",
+  "type": "conceptual",
+  "start": 480.0,
+  "end": 510.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0011",
+  "query": "Why does the RDBMS automatically update the view for professors joining CSE after 2000?",
+  "type": "conceptual",
+  "start": 705.0,
+  "end": 750.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0012",
+  "query": "Why are updates on views generally restricted according to the lecture?",
+  "type": "conceptual",
+  "start": 885.0,
+  "end": 960.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0013",
+  "query": "Why are updates to views restricted in database systems?",
+  "type": "conceptual",
+  "start": 900.0,
+  "end": 975.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0014",
+  "query": "What ambiguity occurs when updating a view if the primary key is not included?",
+  "type": "definitional",
+  "start": 945.0,
+  "end": 975.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0017",
+  "query": "Why is there ambiguity in upgrading a student's status from U to D?",
+  "type": "conceptual",
+  "start": 1170.0,
+  "end": 1260.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0018",
+  "query": "Why are updates restricted on views that join multiple tables?",
+  "type": "procedural",
+  "start": 1245.0,
+  "end": 1320.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0019",
+  "query": "How do you compute the average number of credits per department in a view?",
+  "type": "procedural",
+  "start": 1320.0,
+  "end": 1395.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0020",
+  "query": "Why are updates not allowed on views that use aggregate functions?",
+  "type": "conceptual",
+  "start": 1395.0,
+  "end": 1470.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0021",
+  "query": "What are the restrictions for updating views in SQL?",
+  "type": "definitional",
+  "start": 1515.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0022",
+  "query": "How do views provide restricted access to data?",
+  "type": "conceptual",
+  "start": 1560.0,
+  "end": 1635.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0024",
+  "query": "What is the standard for creating views in SQL?",
+  "type": "conceptual",
+  "start": 1650.0,
+  "end": 1710.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0026",
+  "query": "How to insert data into a table using a SELECT query?",
+  "type": "procedural",
+  "start": 1815.0,
+  "end": 1860.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0027",
+  "query": "How to delete rows from a table based on a specific condition?",
+  "type": "procedural",
+  "start": 2010.0,
+  "end": 2070.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0028",
+  "query": "What happens if you delete without a WHERE clause in SQL?",
+  "type": "conceptual",
+  "start": 2040.0,
+  "end": 2070.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0029",
+  "query": "Why is it important to mark rows before deleting in SQL?",
+  "type": "conceptual",
+  "start": 2160.0,
+  "end": 2220.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0030",
+  "query": "How do you update phone numbers for all CSE department professors in SQL?",
+  "type": "procedural",
+  "start": 2250.0,
+  "end": 2325.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0031",
+  "query": "How do you use a subquery to find the minimum marks in a branch for deletion?",
+  "type": "procedural",
+  "start": 2115.0,
+  "end": 2175.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0032",
+  "query": "How do you sort professor names alphabetically using SQL?",
+  "type": "procedural",
+  "start": 2340.0,
+  "end": 2415.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0034",
+  "query": "What is a NULL predicate in SQL?",
+  "type": "definitional",
+  "start": 2415.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0035",
+  "query": "How to use BETWEEN for range queries in SQL?",
+  "type": "procedural",
+  "start": 2460.0,
+  "end": 2490.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "019_HHled4HwuGg",
+  "yt": "HHled4HwuGg",
+  "query_id": "Q0036",
+  "query": "What is the purpose of the DISTINCT keyword in SQL?",
+  "type": "conceptual",
+  "start": 2490.0,
+  "end": 2520.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0004",
+  "query": "What components make up a centralized database architecture?",
+  "type": "definitional",
+  "start": 60.0,
+  "end": 105.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0005",
+  "query": "What is embedded SQL?",
+  "type": "definitional",
+  "start": 300.0,
+  "end": 360.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0007",
+  "query": "What is JDBC?",
+  "type": "definitional",
+  "start": 390.0,
+  "end": 435.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0008",
+  "query": "What is impedance mismatch?",
+  "type": "conceptual",
+  "start": 480.0,
+  "end": 540.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0009",
+  "query": "how to handle data type mismatches between SQL and programming languages",
+  "type": "conceptual",
+  "start": 615.0,
+  "end": 675.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0010",
+  "query": "what is a language binding in the context of SQL and programming languages",
+  "type": "definitional",
+  "start": 615.0,
+  "end": 675.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0011",
+  "query": "how to provide iterators for query results in SQL",
+  "type": "procedural",
+  "start": 645.0,
+  "end": 705.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0012",
+  "query": "what is embedded SQL",
+  "type": "definitional",
+  "start": 750.0,
+  "end": 810.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0013",
+  "query": "How is data transferred from the database to the C program using host variables?",
+  "type": "procedural",
+  "start": 900.0,
+  "end": 960.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0014",
+  "query": "What is the purpose of the EXEC SQL begin declare section?",
+  "type": "definitional",
+  "start": 960.0,
+  "end": 1020.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0015",
+  "query": "Why are variables prefixed with a colon in SQL commands?",
+  "type": "conceptual",
+  "start": 990.0,
+  "end": 1080.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0016",
+  "query": "How do you handle errors in SQL commands using SQLSTATE?",
+  "type": "procedural",
+  "start": 1125.0,
+  "end": 1200.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0017",
+  "query": "What is SQLSTATE and how is it used in database communication?",
+  "type": "definitional",
+  "start": 1200.0,
+  "end": 1290.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0018",
+  "query": "How do you set up a database connection in embedded SQL?",
+  "type": "procedural",
+  "start": 1290.0,
+  "end": 1365.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0019",
+  "query": "What is the SQL command to insert data into a database using host variables?",
+  "type": "procedural",
+  "start": 1485.0,
+  "end": 1545.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0020",
+  "query": "How do you handle errors using SQLSTATE in a program?",
+  "type": "procedural",
+  "start": 1215.0,
+  "end": 1275.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0021",
+  "query": "How do you use host language variables in an SQL INSERT command?",
+  "type": "procedural",
+  "start": 1485.0,
+  "end": 1545.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0022",
+  "query": "What is a cursor in database operations?",
+  "type": "definitional",
+  "start": 1605.0,
+  "end": 1650.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0023",
+  "query": "When is a cursor required for SQL queries?",
+  "type": "conceptual",
+  "start": 1620.0,
+  "end": 1665.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0024",
+  "query": "Why don't INSERT, DELETE, or UPDATE commands need a cursor?",
+  "type": "conceptual",
+  "start": 1710.0,
+  "end": 1755.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0025",
+  "query": "When is a cursor not required in a SQL query?",
+  "type": "conceptual",
+  "start": 1785.0,
+  "end": 1830.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0026",
+  "query": "What is the purpose of the FETCH command in cursor handling?",
+  "type": "definitional",
+  "start": 1935.0,
+  "end": 1995.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0027",
+  "query": "How do you declare a cursor in SQL?",
+  "type": "procedural",
+  "start": 1845.0,
+  "end": 1890.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0028",
+  "query": "How do you open a cursor in SQL?",
+  "type": "procedural",
+  "start": 1875.0,
+  "end": 1920.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0030",
+  "query": "What is dynamic SQL and why is it important?",
+  "type": "conceptual",
+  "start": 2100.0,
+  "end": 2205.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0031",
+  "query": "How do you use prepare and execute in embedded SQL?",
+  "type": "procedural",
+  "start": 2175.0,
+  "end": 2250.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0032",
+  "query": "How can you dynamically form SQL queries based on user input?",
+  "type": "conceptual",
+  "start": 2250.0,
+  "end": 2340.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0033",
+  "query": "What are APA-based approaches in database management?",
+  "type": "conceptual",
+  "start": 2385.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0034",
+  "query": "What is ODBC and how does it differ from embedded SQL?",
+  "type": "definitional",
+  "start": 2385.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0035",
+  "query": "How do database vendors implement standardized function calls like JDBC?",
+  "type": "procedural",
+  "start": 2430.0,
+  "end": 2490.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0036",
+  "query": "What are the advantages of using APA-based approaches over embedded SQL?",
+  "type": "conceptual",
+  "start": 2460.0,
+  "end": 2550.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0037",
+  "query": "How to develop applications for multiple database servers in accommodation systems?",
+  "type": "conceptual",
+  "start": 2685.0,
+  "end": 2775.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0038",
+  "query": "How to dynamically connect to different hotel databases in an application?",
+  "type": "procedural",
+  "start": 2730.0,
+  "end": 2790.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0039",
+  "query": "What are the challenges in developing applications for multiple databases?",
+  "type": "conceptual",
+  "start": 2760.0,
+  "end": 2805.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "020_jb-7jDate8w",
+  "yt": "jb-7jDate8w",
+  "query_id": "Q0040",
+  "query": "What is the advantage of using a general-purpose language in database applications?",
+  "type": "definitional",
+  "start": 2835.0,
+  "end": 2895.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0005",
+  "query": "How does redundant data affect system performance?",
+  "type": "conceptual",
+  "start": 300.0,
+  "end": 390.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0006",
+  "query": "What are the challenges of complex database designs with many relations?",
+  "type": "conceptual",
+  "start": 375.0,
+  "end": 435.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0007",
+  "query": "What is dependency theory in database design?",
+  "type": "definitional",
+  "start": 420.0,
+  "end": 495.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0010",
+  "query": "What is redundant storage in the context of combining student and department data?",
+  "type": "definitional",
+  "start": 645.0,
+  "end": 705.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0011",
+  "query": "What is an insertion anomaly in this database scheme?",
+  "type": "definitional",
+  "start": 795.0,
+  "end": 855.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0012",
+  "query": "What is a deletion anomaly in this combined student-department relation?",
+  "type": "definitional",
+  "start": 855.0,
+  "end": 930.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0013",
+  "query": "What is an update anomaly?",
+  "type": "definitional",
+  "start": 915.0,
+  "end": 960.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0015",
+  "query": "What is the first normal form?",
+  "type": "definitional",
+  "start": 1035.0,
+  "end": 1095.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0016",
+  "query": "Why are functional dependencies important?",
+  "type": "conceptual",
+  "start": 1080.0,
+  "end": 1140.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0019",
+  "query": "What is a functional dependency in database theory?",
+  "type": "definitional",
+  "start": 1290.0,
+  "end": 1335.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0020",
+  "query": "What are multi-valued dependencies and how do they relate to functional dependencies?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1260.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0021",
+  "query": "Why does a key K determine all attributes A in a database schema?",
+  "type": "definitional",
+  "start": 1500.0,
+  "end": 1575.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0024",
+  "query": "Why might room numbers be considered as strings instead of just numbers in a database?",
+  "type": "conceptual",
+  "start": 1740.0,
+  "end": 1800.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0026",
+  "query": "How does hostel name and room number determine roll number?",
+  "type": "definitional",
+  "start": 1920.0,
+  "end": 1995.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0027",
+  "query": "Why does hostel name determine sex in this scenario?",
+  "type": "conceptual",
+  "start": 2040.0,
+  "end": 2130.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0028",
+  "query": "How do you write functional dependencies correctly?",
+  "type": "procedural",
+  "start": 1815.0,
+  "end": 1860.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0029",
+  "query": "What is a functional dependency between hostel name and sex?",
+  "type": "definitional",
+  "start": 2055.0,
+  "end": 2130.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0030",
+  "query": "How are functional dependencies determined in database design?",
+  "type": "conceptual",
+  "start": 2265.0,
+  "end": 2370.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0034",
+  "query": "What is a trivial functional dependency?",
+  "type": "definitional",
+  "start": 2415.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "021_NfHGvgMi6rw",
+  "yt": "NfHGvgMi6rw",
+  "query_id": "Q0035",
+  "query": "What is a non-trivial functional dependency?",
+  "type": "definitional",
+  "start": 2460.0,
+  "end": 2520.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0001",
+  "query": "What is the definition of functional dependencies?",
+  "type": "definitional",
+  "start": 25.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0002",
+  "query": "How is functional dependency defined in terms of attributes?",
+  "type": "definitional",
+  "start": 25.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0005",
+  "query": "Does agreeing on prerequisite course imply same course ID?",
+  "type": "conceptual",
+  "start": 315.0,
+  "end": 375.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0006",
+  "query": "Does course ID determine prerequisites?",
+  "type": "conceptual",
+  "start": 360.0,
+  "end": 390.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0007",
+  "query": "Are there cases with no functional dependencies?",
+  "type": "conceptual",
+  "start": 390.0,
+  "end": 420.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0008",
+  "query": "What is the key in the student example?",
+  "type": "definitional",
+  "start": 480.0,
+  "end": 525.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0010",
+  "query": "Why are department names considered unique in a database?",
+  "type": "conceptual",
+  "start": 645.0,
+  "end": 690.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0012",
+  "query": "What does it mean for HOD to functionally determine other attributes?",
+  "type": "definitional",
+  "start": 840.0,
+  "end": 885.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0013",
+  "query": "What are functional dependencies in database modeling?",
+  "type": "conceptual",
+  "start": 885.0,
+  "end": 930.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0014",
+  "query": "How can functional dependencies be derived mechanically from existing ones?",
+  "type": "procedural",
+  "start": 990.0,
+  "end": 1050.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0015",
+  "query": "What is the transitivity property in functional dependencies?",
+  "type": "conceptual",
+  "start": 1035.0,
+  "end": 1110.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0016",
+  "query": "What is the entailment relation in functional dependencies?",
+  "type": "definitional",
+  "start": 1170.0,
+  "end": 1230.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0019",
+  "query": "What is the closure of a set of functional dependencies?",
+  "type": "definitional",
+  "start": 1335.0,
+  "end": 1380.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0020",
+  "query": "How does the augmentation rule work in functional dependencies?",
+  "type": "procedural",
+  "start": 1425.0,
+  "end": 1500.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0021",
+  "query": "What is the augmentation rule in functional dependencies?",
+  "type": "definitional",
+  "start": 1560.0,
+  "end": 1605.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0022",
+  "query": "Explain the transitive rule with an example.",
+  "type": "conceptual",
+  "start": 1590.0,
+  "end": 1635.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0023",
+  "query": "What is the decomposition rule?",
+  "type": "definitional",
+  "start": 1680.0,
+  "end": 1755.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0024",
+  "query": "Describe the union rule in functional dependencies.",
+  "type": "definitional",
+  "start": 1740.0,
+  "end": 1800.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0025",
+  "query": "What is the pseudo transitive rule in functional dependencies?",
+  "type": "definitional",
+  "start": 1785.0,
+  "end": 1875.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0026",
+  "query": "Why are rules 4,5,6 not necessary in Armstrong's rules?",
+  "type": "conceptual",
+  "start": 1860.0,
+  "end": 1905.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0027",
+  "query": "How do you prove X determines YZ using Armstrong's rules?",
+  "type": "procedural",
+  "start": 1995.0,
+  "end": 2085.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0028",
+  "query": "What are the three necessary and sufficient rules in Armstrong's theory?",
+  "type": "definitional",
+  "start": 1920.0,
+  "end": 1980.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0030",
+  "query": "Why are rules 4,5,6 considered shortcuts in functional dependencies?",
+  "type": "conceptual",
+  "start": 2115.0,
+  "end": 2160.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0031",
+  "query": "What are Armstrong's Axioms in database systems?",
+  "type": "definitional",
+  "start": 2190.0,
+  "end": 2280.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0032",
+  "query": "What does completeness mean in Armstrong's Axioms?",
+  "type": "conceptual",
+  "start": 2325.0,
+  "end": 2385.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0033",
+  "query": "What is the soundness of Armstrong's Axioms?",
+  "type": "conceptual",
+  "start": 2400.0,
+  "end": 2445.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "022_Q5jbdZtnOjg",
+  "yt": "Q5jbdZtnOjg",
+  "query_id": "Q0035",
+  "query": "What is the completeness of Armstrong's Axioms?",
+  "type": "conceptual",
+  "start": 2415.0,
+  "end": 2475.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0003",
+  "query": "Which chapters cover normal forms in the book?",
+  "type": "definitional",
+  "start": 30.0,
+  "end": 60.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0005",
+  "query": "Explain the relationship between Armstrong's axioms and the entailment relation in database systems",
+  "type": "conceptual",
+  "start": 285.0,
+  "end": 360.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0006",
+  "query": "Why is the soundness proof of Armstrong's axioms considered easier than the completeness proof?",
+  "type": "conceptual",
+  "start": 345.0,
+  "end": 405.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0008",
+  "query": "What is the reflexive rule in Armstrong's axioms and why is it considered trivial?",
+  "type": "definitional",
+  "start": 465.0,
+  "end": 510.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0009",
+  "query": "What is the correctness of rule 3 in functional dependencies?",
+  "type": "conceptual",
+  "start": 585.0,
+  "end": 645.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0010",
+  "query": "What is soundness in the context of Armstrong's axioms?",
+  "type": "definitional",
+  "start": 645.0,
+  "end": 705.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0011",
+  "query": "What is attribute closure in database systems?",
+  "type": "definitional",
+  "start": 750.0,
+  "end": 810.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0012",
+  "query": "How do you check if X determines Y using attribute closure?",
+  "type": "procedural",
+  "start": 855.0,
+  "end": 915.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0016",
+  "query": "What is the union rule in Armstrong's axioms?",
+  "type": "definitional",
+  "start": 1035.0,
+  "end": 1080.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0017",
+  "query": "What is the contrapositive in the context of Armstrong's axioms?",
+  "type": "conceptual",
+  "start": 1215.0,
+  "end": 1275.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0018",
+  "query": "How is entailment defined in database theory?",
+  "type": "definitional",
+  "start": 1305.0,
+  "end": 1335.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0020",
+  "query": "How do Armstrong's axioms relate to proving completeness?",
+  "type": "conceptual",
+  "start": 1170.0,
+  "end": 1215.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0021",
+  "query": "What is the main goal of the proof discussed in this segment?",
+  "type": "conceptual",
+  "start": 1470.0,
+  "end": 1530.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0024",
+  "query": "What is the significance of selecting attribute A in this proof?",
+  "type": "definitional",
+  "start": 1755.0,
+  "end": 1800.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0025",
+  "query": "What is the relationship between X and W in terms of functional dependencies?",
+  "type": "definitional",
+  "start": 1800.0,
+  "end": 1860.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0026",
+  "query": "How does the reflexive rule apply to Z determining A in this context?",
+  "type": "conceptual",
+  "start": 1860.0,
+  "end": 1920.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0027",
+  "query": "Why does the assumption that W determines Z lead to a contradiction?",
+  "type": "conceptual",
+  "start": 1905.0,
+  "end": 1980.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0028",
+  "query": "Why are instances not considered when deriving functional dependencies using Armstrong's axioms?",
+  "type": "conceptual",
+  "start": 1980.0,
+  "end": 2070.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0029",
+  "query": "What proof method is used to show X determines Y isn't satisfied by r?",
+  "type": "procedural",
+  "start": 2085.0,
+  "end": 2145.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "023_Zz43we9bTOM",
+  "yt": "Zz43we9bTOM",
+  "query_id": "Q0033",
+  "query": "What is the definition of F+ in database systems?",
+  "type": "definitional",
+  "start": 2355.0,
+  "end": 2415.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0002",
+  "query": "How do you calculate attribute closure step by step?",
+  "type": "procedural",
+  "start": 30.0,
+  "end": 75.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0003",
+  "query": "What are normal forms in database normalization?",
+  "type": "conceptual",
+  "start": 135.0,
+  "end": 195.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0004",
+  "query": "What is full functional dependency?",
+  "type": "definitional",
+  "start": 285.0,
+  "end": 315.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0006",
+  "query": "What is second normal form?",
+  "type": "definitional",
+  "start": 345.0,
+  "end": 405.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0007",
+  "query": "What is a non-prime attribute?",
+  "type": "definitional",
+  "start": 375.0,
+  "end": 405.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0008",
+  "query": "How do you decompose a relation?",
+  "type": "procedural",
+  "start": 570.0,
+  "end": 645.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0009",
+  "query": "How is the decomposition performed to resolve the sex attribute issue in the hostel detail relation?",
+  "type": "procedural",
+  "start": 585.0,
+  "end": 660.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0011",
+  "query": "Why is decomposition used to achieve second normal form according to the lecture?",
+  "type": "conceptual",
+  "start": 735.0,
+  "end": 810.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0012",
+  "query": "What is the key in the book relation example provided in the lecture?",
+  "type": "definitional",
+  "start": 870.0,
+  "end": 945.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0014",
+  "query": "Why are multiple attribute keys important for second normal form?",
+  "type": "conceptual",
+  "start": 1020.0,
+  "end": 1050.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0017",
+  "query": "What is transitive dependency?",
+  "type": "definitional",
+  "start": 1125.0,
+  "end": 1215.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0019",
+  "query": "What is third normal form?",
+  "type": "definitional",
+  "start": 1425.0,
+  "end": 1470.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0020",
+  "query": "Why is the relation not in third normal form?",
+  "type": "conceptual",
+  "start": 1485.0,
+  "end": 1515.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0021",
+  "query": "What is the remedy for violating third normal form?",
+  "type": "conceptual",
+  "start": 1485.0,
+  "end": 1530.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0022",
+  "query": "How are transitive dependencies removed in the department relation?",
+  "type": "procedural",
+  "start": 1485.0,
+  "end": 1560.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0023",
+  "query": "What are the benefits of third normal form?",
+  "type": "definitional",
+  "start": 1530.0,
+  "end": 1620.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0024",
+  "query": "What is the alternate definition of third normal form?",
+  "type": "definitional",
+  "start": 1680.0,
+  "end": 1710.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0025",
+  "query": "What is a partial dependency in databases?",
+  "type": "definitional",
+  "start": 1845.0,
+  "end": 1890.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0027",
+  "query": "How do you determine if a relation has a transitive dependency?",
+  "type": "procedural",
+  "start": 1890.0,
+  "end": 1965.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0028",
+  "query": "What is Boyce-Codd normal form (BCNF)?",
+  "type": "definitional",
+  "start": 1965.0,
+  "end": 2010.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0029",
+  "query": "What is the third normal form condition for functional dependencies?",
+  "type": "definitional",
+  "start": 2115.0,
+  "end": 2175.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0031",
+  "query": "Why might we not always use Boyce-Codd normal form in database design?",
+  "type": "conceptual",
+  "start": 2385.0,
+  "end": 2460.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "024_2tPNtnCfGzo",
+  "yt": "2tPNtnCfGzo",
+  "query_id": "Q0033",
+  "query": "Why is third normal form still studied instead of Boyce-Codd normal form?",
+  "type": "conceptual",
+  "start": 2385.0,
+  "end": 2460.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0001",
+  "query": "What is decomposition in database normalization?",
+  "type": "definitional",
+  "start": 150.0,
+  "end": 210.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0002",
+  "query": "Can you explain the grade info example of decomposition?",
+  "type": "conceptual",
+  "start": 240.0,
+  "end": 315.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0006",
+  "query": "How is data split into R1 and R2 during decomposition?",
+  "type": "procedural",
+  "start": 360.0,
+  "end": 435.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0007",
+  "query": "Why are functional dependencies important in decomposition?",
+  "type": "conceptual",
+  "start": 495.0,
+  "end": 570.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0008",
+  "query": "What is the dependency preserving property in database decomposition?",
+  "type": "definitional",
+  "start": 510.0,
+  "end": 570.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0009",
+  "query": "What is lossless decomposition in databases?",
+  "type": "definitional",
+  "start": 600.0,
+  "end": 660.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0010",
+  "query": "How is lossless decomposition formally defined?",
+  "type": "conceptual",
+  "start": 600.0,
+  "end": 660.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0011",
+  "query": "How do you check if a decomposition is lossless?",
+  "type": "procedural",
+  "start": 630.0,
+  "end": 690.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0012",
+  "query": "Why is a natural join used in lossless decomposition?",
+  "type": "procedural",
+  "start": 645.0,
+  "end": 690.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0013",
+  "query": "Why does decomposing into AB and BC result in spurious tuples?",
+  "type": "conceptual",
+  "start": 960.0,
+  "end": 1035.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0014",
+  "query": "What are spurious tuples in database decomposition?",
+  "type": "definitional",
+  "start": 1005.0,
+  "end": 1065.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0015",
+  "query": "What is a lossy decomposition?",
+  "type": "definitional",
+  "start": 1050.0,
+  "end": 1080.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0016",
+  "query": "How does the absence of functional dependencies in B cause spurious tuples?",
+  "type": "conceptual",
+  "start": 1170.0,
+  "end": 1215.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0017",
+  "query": "What is dependency preserving in database decomposition?",
+  "type": "definitional",
+  "start": 1245.0,
+  "end": 1305.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0018",
+  "query": "Why are lossless decompositions important in achieving normal forms?",
+  "type": "definitional",
+  "start": 1230.0,
+  "end": 1260.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0019",
+  "query": "How do you determine if a decomposition preserves dependencies?",
+  "type": "procedural",
+  "start": 1410.0,
+  "end": 1470.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0020",
+  "query": "Why is it important for a decomposition to preserve dependencies in an RDBMS?",
+  "type": "conceptual",
+  "start": 1470.0,
+  "end": 1530.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0023",
+  "query": "What algorithm is used to check if a decomposition is lossless?",
+  "type": "procedural",
+  "start": 1755.0,
+  "end": 1815.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0024",
+  "query": "Can you explain the example of dependency preserving decomposition with A, B, C?",
+  "type": "conceptual",
+  "start": 1605.0,
+  "end": 1680.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0025",
+  "query": "What is the structure of the matrix S in database decomposition?",
+  "type": "definitional",
+  "start": 1800.0,
+  "end": 1830.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0026",
+  "query": "How is the matrix S initialized in the decomposition process?",
+  "type": "procedural",
+  "start": 1815.0,
+  "end": 1875.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0027",
+  "query": "What is the role of the bij symbols in the matrix S?",
+  "type": "conceptual",
+  "start": 1830.0,
+  "end": 1905.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0028",
+  "query": "How are functional dependencies enforced in the matrix S?",
+  "type": "procedural",
+  "start": 1950.0,
+  "end": 2025.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0029",
+  "query": "What is the algorithm for decomposing a relation based on functional dependencies?",
+  "type": "procedural",
+  "start": 2130.0,
+  "end": 2190.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0030",
+  "query": "How do you determine if a decomposition is lossless?",
+  "type": "definitional",
+  "start": 2160.0,
+  "end": 2190.0,
+  "verdict": "Accept"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0031",
+  "query": "Can you explain the example with roll number, name, and advisor?",
+  "type": "conceptual",
+  "start": 2220.0,
+  "end": 2280.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0032",
+  "query": "What steps are involved in enforcing functional dependencies in the matrix?",
+  "type": "procedural",
+  "start": 2370.0,
+  "end": 2445.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0033",
+  "query": "How does roll number determine name and advisor in the example?",
+  "type": "conceptual",
+  "start": 2385.0,
+  "end": 2445.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0034",
+  "query": "What is the condition for a decomposition to be lossless according to the lecture?",
+  "type": "definitional",
+  "start": 2580.0,
+  "end": 2655.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0036",
+  "query": "Why is the decomposition of grade info into roll number, course, grade, and student name considered lossless?",
+  "type": "definitional",
+  "start": 2625.0,
+  "end": 2685.0,
+  "verdict": "Correct"
+ },
+ {
+  "video_id": "025_7frdVKSgqek",
+  "yt": "7frdVKSgqek",
+  "query_id": "Q0040",
+  "query": "What are the key properties required for database decompositions?",
+  "type": "conceptual",
+  "start": 2670.0,
+  "end": 2730.0,
+  "verdict": "Correct"
+ }
+]

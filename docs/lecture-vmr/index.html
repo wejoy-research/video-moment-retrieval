@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Where Was That Explained?</title>
+<meta name="description" content="Lecture videos are long and visually static, and the answer to a student&#x27;s question lies in what the lecturer says. On a human-verified benchmark, the visual pathway of general video moment retrieval barely beats chance, the transcript carries the evidence, and a constant answer length is a strong baseline that every method should report.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Where Was That Explained?">
+<meta property="og:description" content="Lecture videos are long and visually static, and the answer to a student&#x27;s question lies in what the lecturer says. On a human-verified benchmark, the visual pathway of general video moment retrieval barely beats chance, the transcript carries the evidence, and a constant answer length is a strong baseline that every method should report.">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<main>
+
+<header class="hero">
+  <p class="venue">ViLaMA 2026 &middot; Vision Language Models and Applications workshop at ICVGIP 2026, Kolkata</p>
+  <h1>Where Was That Explained?</h1>
+  <p class="subtitle">A Human-Verified Benchmark and a Lightweight Adapter for Grounding Student Questions in Lecture Video</p>
+  <p class="authors"><span>Sagnik Pal<sup>1,&lowast;</sup></span> <span>Seshadri Mazumder<sup>2,&lowast;</sup></span></p>
+  <p class="affils"><span><sup>1</sup>Ramakrishna Mission Vivekananda Educational and Research Institute, Howrah</span>
+    <span><sup>2</sup>International Institute of Information Technology, Hyderabad</span></p>
+  <p class="note"><sup>&lowast;</sup>Also with WEJOY Innovation Ventures Private Limited, Kharagpur, India</p>
+  <nav class="links" aria-label="Paper, benchmark, code and citation">
+    <a class="btn" href="static/pdf/paper.pdf"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Paper</a>
+    <a class="btn" href="https://github.com/wejoy-research/video-moment-retrieval/tree/main/lecture-vmr/data"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg>Benchmark</a>
+    <a class="btn" href="https://github.com/wejoy-research/video-moment-retrieval/tree/main/lecture-vmr"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg>Code</a>
+    <a class="btn" href="#bibtex"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h5v5c0 3-1.5 5-4 6"/><path d="M14 6h5v5c0 3-1.5 5-4 6"/></svg>BibTeX</a>
+  </nav>
+</header>
+
+<figure class="wide">
+  <a href="static/img/fig_teaser.png" title="Open the full-size figure"><img src="static/img/fig_teaser.png" width="1848" height="739" alt="Three panels. Left: a student question above four lecture frames – the frame visual retrieval returns (a server-room image from the start of the lecture) and three frames from before, inside and after the answer that all show the same slide with the lecturer in a corner inset; below them a zoomed timeline from 13:20 to 18:00 with the annotated answer, transcript retrieval&#x27;s interval overlapping it and the visually re-ranked interval after it, and two transcript excerpts, one inside the answer with the words shared with the question highlighted and one where the re-ranked interval lands. Top right: a dot plot of per-question ROC-AUC for two transcript channels and two CLIP frame channels, over the whole lecture and within three minutes of the answer. Bottom right: a bar chart of R1@0.5 for the learned ranker with adaptive length, transcript plus visual re-ranking, transcript only, Moment-DETR zero-shot, visual frame only, and a random interval."></a>
+  <figcaption><strong>Grounding a student&rsquo;s question in a lecture, and why the visual pathway does not help.</strong>
+    (A)&nbsp;A real benchmark item: visual frame retrieval returns a frame that looks related but is in the wrong place,
+    while around the answer the same slide stays on screen and the answer is identified by what is said.
+    (B)&nbsp;Over all questions, how well image and transcript features separate the answer from neighbouring minutes.</figcaption>
+</figure>
+<p class="hint">Tap a figure to open it at full size.</p>
+
+<p class="tldr"><strong>In short.</strong> Lecture videos are long and visually static, and the answer to a student&#x27;s question lies in what the lecturer says. On a human-verified benchmark, the visual pathway of general video moment retrieval barely beats chance, the transcript carries the evidence, and a constant answer length is a strong baseline that every method should report.</p>
+
+<section id="abstract">
+  <h2>Abstract</h2>
+  <p>A student who did not follow a step in a recorded lecture wants the minute that explains it, not the lecture. This is video moment retrieval (VMR), but a lecture runs for 43.5 minutes on average, mostly over a static slide or blackboard, and the evidence is almost entirely in what the lecturer says. We contribute LECTURE-VMR, 663 question-interval pairs over 25 lectures, each reviewed by a human annotator: of 908 candidates generated from transcripts, 26.4% were rejected and 11.0% kept only after boundary correction. A provisional extension over 4 further courses (262 model-verified and 2047 silver pairs) is excluded from all reported results. On this benchmark the visual pathway of general VMR fails. Frame retrieval reaches R1@0.5 of 4.5% and a published VMR model run zero-shot 0.8%, against 0.8% for a random interval, and re-ranking transcript candidates by visual similarity loses 13.1 points (95% CI 9.8-16.6). Measured on every question, image features separate the answer from neighbouring minutes barely above chance (ROC-AUC 0.58 against 0.80 for the transcript). Targets are long (median 60.0 s) and their lengths coarse, so a constant length is a strong prior: a learned ranker whose predictions are re-emitted at 60 s beats every method we evaluate. Our lecture adapter, a 2M-parameter module over frozen encoders, gains 13.4 points of R1@0.5 over transcript retrieval, but a constant length gives the same gain, the ranker beats it, and its ablation shows that it relies on hand-computed similarity features. At this size the benchmark supports learning how to combine evidence, not what the evidence is. Because questions were generated from the transcripts that text retrieval searches, text scores are upper estimates: on questions sharing at most half their vocabulary with the answer they fall by over two fifths, yet remain far above vision.</p>
+</section>
+
+<section id="benchmark">
+  <h2>The benchmark at a glance</h2>
+  <dl class="glance">
+    <dt>Task</dt><dd>Given a student&rsquo;s question about a recorded lecture, return the interval of the lecture that
+      answers it.</dd>
+    <dt>Data</dt><dd>663 question&ndash;interval pairs over 25 lectures of the NPTEL course <i>Introduction to Database
+      Systems</i>; a lecture runs for 43.5 minutes on average.</dd>
+    <dt>Verification</dt><dd>908 candidates generated from transcripts, each reviewed by a human annotator: 26.4% were
+      rejected and 11.0% kept only after boundary correction.</dd>
+    <dt>Splits</dt><dd>5 lecture-disjoint folds. A provisional extension over 4 further courses (262 model-verified and
+      2047 silver pairs) is excluded from all reported results.</dd>
+  </dl>
+  <figure class="wide">
+    <a href="static/img/fig_stats.png" title="Open the full-size figure"><img src="static/img/fig_stats.png" width="1597" height="527" alt="Three panels: a histogram of target interval lengths for the core split and the machine-verified extension; a bar chart of the three question-type counts; and a sorted bar chart of the number of questions per lecture." loading="lazy"></a>
+    <figcaption>Benchmark statistics: (a)&nbsp;target interval lengths, (b)&nbsp;question types, none of which asks
+      about what is visible on screen, (c)&nbsp;questions per lecture.</figcaption>
+  </figure>
+</section>
+
+<section id="findings">
+  <h2>What we find</h2>
+  <div class="two">
+    <div>
+      <h3>The visual pathway of general moment retrieval fails</h3>
+      <p>Frame retrieval reaches R1@0.5 of 4.5% and a published VMR model run zero-shot 0.8%, against 0.8% for a
+        random interval, and re-ranking transcript candidates by visual similarity loses 13.1 points. Image features
+        separate the answer from neighbouring minutes barely above chance (ROC-AUC 0.58, against 0.80 for the
+        transcript).</p>
+    </div>
+    <figure class="col">
+      <a href="static/img/fig_qual.png" title="Open the full-size figure"><img src="static/img/fig_qual.png" width="1205" height="905" alt="Three stacked timeline panels, one per question, each showing the annotated answer interval, the learned method&#x27;s predicted interval and the visual frame baseline&#x27;s predicted interval, with IoU values." loading="lazy"></a>
+      <figcaption>Predictions on held-out lectures, one per question type, chosen by a fixed rule rather than for
+        appearance: the learned method and visual frame retrieval against the annotated answer.</figcaption>
+    </figure>
+  </div>
+  <h3>A constant answer length is a strong prior</h3>
+  <p>Targets are long (median 60.0&nbsp;s) and their lengths coarse: a learned ranker whose predictions are re-emitted
+    at 60&nbsp;s beats every method we evaluate. When you report a method on the benchmark, also report it with its
+    predicted centre re-emitted at that constant length.</p>
+  <h3>The adapter learns how to combine evidence, not what the evidence is</h3>
+  <p>Our lecture adapter, a 2M-parameter module over frozen encoders, gains 13.4 points of R1@0.5 over transcript
+    retrieval, but a constant length gives the same gain, the ranker beats it, and its ablation shows that it relies
+    on hand-computed similarity features.</p>
+  <h3>Text scores are upper estimates</h3>
+  <p>The questions were generated from the transcripts that text retrieval searches. On questions sharing at most half
+    their vocabulary with the answer, text scores fall by over two fifths, yet remain far above vision.</p>
+</section>
+
+<section id="data">
+  <h2>Benchmark and code</h2>
+  <p>The release contains the question&ndash;interval annotations, the full verification record (every reviewed
+    candidate and its outcome), the lecture-disjoint splits, video identifiers, the code for downloading, features,
+    baselines, the ranker and the adapter, and the per-question predictions behind every table of the paper. The
+    videos are not redistributed: they are public on YouTube, and the release&rsquo;s download script fetches them with
+    their subtitles. Score your predictions with</p>
+  <pre><code>python code/evaluate.py my_predictions.json      # [{"video_id", "query_id", "start", "end"}, ...]</code></pre>
+  <p>Repository: <a href="https://github.com/wejoy-research/video-moment-retrieval/tree/main/lecture-vmr">https://github.com/wejoy-research/video-moment-retrieval/tree/main/lecture-vmr</a></p>
+</section>
+
+<section id="bibtex">
+  <h2>BibTeX</h2>
+  <div class="bib">
+    <button class="copy" type="button" data-target="bibtex-text">Copy</button>
+    <pre><code id="bibtex-text">@inproceedings{pal2026where,
+  title     = {Where Was That Explained? {A} Human-Verified Benchmark and a Lightweight Adapter
+               for Grounding Student Questions in Lecture Video},
+  author    = {Pal, Sagnik and Mazumder, Seshadri},
+  booktitle = {ViLaMA Workshop (Vision Language Models and Applications) at the
+               Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)},
+  address   = {Kolkata, India},
+  year      = {2026}
+}</code></pre>
+  </div>
+</section>
+
+<section id="acknowledgements">
+  <h2>Acknowledgements</h2>
+  <p>We thank WEJOY Innovation Ventures Private Limited, where this work was carried out during an internship, and
+    NPTEL and Prof. P. Sreenivasa Kumar (IIT Madras), whose publicly available lectures of <i>Introduction to Database
+    Systems</i> form the benchmark.</p>
+</section>
+
+<footer>Last updated 11 December 2026.</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var el = document.getElementById(b.dataset.target);
+    var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500); };
+    var fallback = function () {
+      var r = document.createRange(); r.selectNodeContents(el);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Press Ctrl+C";
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(el.innerText).then(done, fallback);
+    else fallback();
+  });
+});
+</script>
+</body>
+</html>
