@@ -3,6 +3,8 @@
 **Where Was That Explained? A Human-Verified Benchmark and a Lightweight Adapter for Grounding
 Student Questions in Lecture Video** (ICVGIP 2026)
 
+Project page: https://wejoy-research.github.io/video-moment-retrieval/lecture-vmr/
+
 Given a student's question about a recorded lecture, return the interval of the lecture that
 answers it. Lecture-VMR has **663 question–interval pairs over 25 lectures**, and a human annotator
 reviewed every one of them.
