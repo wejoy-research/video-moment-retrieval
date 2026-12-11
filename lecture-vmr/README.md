@@ -16,7 +16,8 @@ reviewed every one of them.
 | `data/splits.json` | The 5 lecture-disjoint folds used in the paper (test / validation / train lectures) |
 | `data/videos.csv` | Lecture ids, YouTube ids and durations |
 | `code/` | Download, features, baselines and ranker, adapter, camera-ready analyses, Moment-DETR zero-shot, `evaluate.py` |
-| `predictions/` | Per-question predictions behind every table in the paper |
+| `predictions/` | Per-question predictions behind every table in the paper and the supplementary material |
+| `supplementary.pdf` | Supplementary material: per-lecture statistics, all method settings, results over folds and seeds, every paired comparison, results by question type and vocabulary overlap, channel diagnostics |
 
 The videos are not redistributed. The 25 lectures are the NPTEL course *Introduction to Database
 Systems* (IIT Madras), published on YouTube. `code/prep.sh` downloads them and their English
