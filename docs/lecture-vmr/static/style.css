@@ -26,6 +26,7 @@ h1 { margin: 0 0 10px; font-size: clamp(28px, 4.4vw, 44px); line-height: 1.14; l
 figure { margin: 30px 0; }
 figure img { display: block; width: 100%; height: auto; }
 figure.col { max-width: 540px; margin-left: auto; margin-right: auto; }
+figure.anim { max-width: 880px; margin-left: auto; margin-right: auto; }
 figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--muted); }
 .tldr { margin: 6px 0 0; padding: 16px 20px; background: var(--soft); border-left: 4px solid var(--ink);
   border-radius: 0 8px 8px 0; font-size: 18px; }
