@@ -34,8 +34,12 @@
 </header>
 
 <figure class="anim">
-  <img src="static/media/g_race.gif" alt="Animation. The predicted time span of every method for one question, against the human-verified answer.">
-  <figcaption>One question, every method: each method&rsquo;s predicted span on the timeline of the lecture, with its overlap with the human-verified answer. These are the real predictions. The lecture is NPTEL, Introduction to Database Systems, Prof. P. Sreenivasa Kumar, IIT Madras.</figcaption>
+  <video autoplay muted loop playsinline preload="auto" poster="static/media/hero.png" aria-label="Animation of the problem: a student asks a question about a long lecture whose slides barely change; video-only methods return the wrong place, while reading the transcript finds the human-verified answer.">
+    <source src="static/media/hero.mp4" type="video/mp4">
+    <img src="static/media/hero.png" alt="Animation of the problem: a student asks a question about a long lecture whose slides barely change; video-only methods return the wrong place, while reading the transcript finds the human-verified answer.">
+  </video>
+  <script>if (matchMedia("(prefers-reduced-motion: reduce)").matches) { var v = document.currentScript.previousElementSibling; v.removeAttribute("autoplay"); v.pause(); }</script>
+  <figcaption>The problem in one picture: a student&rsquo;s question, a long lecture whose slides barely change, and where each kind of method points. The numbers are the real results for one benchmark item. The lecture is NPTEL, Introduction to Database Systems, Prof. P. Sreenivasa Kumar, IIT Madras.</figcaption>
 </figure>
 
 <figure class="wide">
@@ -48,18 +52,6 @@
 <p class="hint">Tap a figure to open it at full size.</p>
 
 <p class="tldr"><strong>In short.</strong> Lecture videos are long and visually static, and the answer to a student&#x27;s question lies in what the lecturer says. On a human-verified benchmark, the visual pathway of general video moment retrieval barely beats chance, the transcript carries the evidence, and a constant answer length is a strong baseline that every method should report.</p>
-
-<section id="animations">
-  <h2>Animations</h2>
-<figure class="anim">
-  <img src="static/media/g_bars.gif" alt="Animation. Bar chart of the recall of every method." loading="lazy">
-  <figcaption>Recall of every method on the benchmark, read from the paper&rsquo;s results.</figcaption>
-</figure>
-<figure class="anim">
-  <img src="static/media/g_length.gif" alt="Animation. Histogram of the lengths of the target moments." loading="lazy">
-  <figcaption>How long the target moments are: a histogram of all target lengths and the constant window length we use.</figcaption>
-</figure>
-</section>
 
 <section id="abstract">
   <h2>Abstract</h2>
